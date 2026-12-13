@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS and Office
+.DS_Store
+~$*
+
+# raw downloads used only by data/scripts/ (too large for GitHub)
+data/raw/

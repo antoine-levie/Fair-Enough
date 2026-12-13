@@ -1,0 +1,28 @@
+# Belgian public pension spending, % of GDP, 1960-1980 (all public pensions: employees, self-employed, civil servants)
+# 1960-1969: employees + self-employed + guaranteed income for the elderly (Federal Planning Bureau, Planning Paper 83, 1997, Figure 9)
+#            + civil servants (the State's pensions budget, National Bank of Belgium Bulletins, scaled to Planning Paper 31 in 1970)
+# 1970-1980: all three groups (Federal Planning Bureau, Planning Paper 31, 1988, Bijlage 1)
+# Chart 2 uses only its path: it is scaled (x 9.07/8.61) so that 1980 meets the OECD series the charts use from 1980 (decision 1, 13 Dec 2026).
+# Typed in from these publications; how each part was put together: data/README.md
+year,pensions_pct_gdp,source
+1960,4.45,PP83 Fig. 9 + NBB budget scaled to PP31
+1961,4.4,PP83 Fig. 9 + NBB budget scaled to PP31
+1962,4.66,PP83 Fig. 9 + NBB budget scaled to PP31
+1963,4.57,PP83 Fig. 9 + NBB budget scaled to PP31
+1964,4.42,PP83 Fig. 9 + NBB budget scaled to PP31
+1965,4.6,PP83 Fig. 9 + NBB budget scaled to PP31
+1966,4.89,PP83 Fig. 9 + NBB budget scaled to PP31
+1967,4.88,PP83 Fig. 9 + NBB budget scaled to PP31
+1968,5.47,PP83 Fig. 9 + NBB budget scaled to PP31
+1969,5.4,PP83 Fig. 9 + NBB budget scaled to PP31
+1970,5.61,PP31 Bijlage 1
+1971,5.79,PP31 Bijlage 1
+1972,6.07,PP31 Bijlage 1
+1973,6.48,PP31 Bijlage 1
+1974,6.82,PP31 Bijlage 1
+1975,7.6,PP31 Bijlage 1
+1976,7.74,PP31 Bijlage 1
+1977,7.85,PP31 Bijlage 1
+1978,8.09,PP31 Bijlage 1
+1979,8.47,PP31 Bijlage 1
+1980,8.61,PP31 Bijlage 1
