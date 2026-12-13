@@ -74,11 +74,11 @@ pensioner (1.58 for those born in 2000, against 2.02 for those born in 1947). Th
 pensions: the Federal Planning Bureau's Planning Paper 83 (1997) for employees and the self-employed
 in 1960–1969, plus civil servants from the State's pensions budget (National Bank of Belgium
 Bulletins), and Planning Paper 31 (1988) for all three groups in 1970–1980. It rises from 4.45% of
-GDP in 1960 to 8.61% in 1980. The OECD gives 9.07% for 1980: it counts more benefits (civil
-servants' survivors' pensions, local government pensions, the guaranteed income for older people)
-and divides by today's revised, larger GDP. So we keep the older series' path and scale it to meet
-the OECD's 1980 value (every year × 1.054), instead of letting spending jump by half a point of GDP
-in 1980. Holding spending at its 1980 level instead, as a first version did, gives 1.59 for the
+GDP in 1960 to 8.61% in 1980. The OECD gives 9.07% for 1980: it counts some benefits the older
+series probably leaves out (notably civil servants' survivors' pensions), and probably divides by
+today's revised, larger GDP (not verified). So we keep the older series' path and scale it to meet
+the OECD's 1980 value (every year × 1.054), instead of letting spending jump by 0.6 points of GDP
+from 1979 to 1980. Holding spending at its 1980 level instead, as a first version did, gives 1.59 for the
 1950s; keeping the older numbers with a step in 1980 gives 1.63. Born 1960 and later: no change.
 The series is [`data/BE_pensions_1960_1980.csv`](data/BE_pensions_1960_1980.csv).
 
@@ -97,9 +97,10 @@ the official counts of pensioners by age group, compared with the population of 
 
 ![Graph 3](output/graph_3_debt_with_later_pension_age/debt_with_later_pension_age.png)
 
-With Denmark's pension ages since 1983, Belgian government debt would be **85% of GDP** in 2025
-instead of 108% (€145 billion less). With Germany's it would hardly change (107%): German legal
-ages were close to Belgium's for most of the period.
+With Denmark's pension ages since 1983, Belgian government debt would be **82% of GDP** in 2025
+instead of 108% (€167 billion less). With Germany's it would be only a little lower (103%, €31
+billion less): German legal ages were close to Belgium's for most of the period, except from 1991
+to mid-1997, when Belgian men could retire from 60.
 
 The FT's recipe: push the age at which Belgians start drawing a pension (the one in graph 2: 62.1
 in 2006, 63.3 in 2025) back by part of the gap between the other country's legal pension age and
@@ -108,9 +109,13 @@ pension spending falls by the same share as the number of pensioners. Each year'
 the debt, and a lower debt means less interest to pay. GDP, taxes and all other spending stay as
 they were.
 
-- **Legal ages**, from which anyone can draw a pension: Belgium 65 for men, 60 for women rising to
+- **Legal ages**, from which anyone can draw a pension: Belgium 65 for men (60 from January 1991 to
+  June 1997: a flexible age from 60 with no career condition, law of 20 July 1990), 60 for women rising to
   65 in 1997–2009, 66 from 2025; Germany 65, 60 for women until 2000, rising to 66; Denmark 67, 65
-  from 2004, back to 67 in 2023.
+  from 2004, back to 67 in 2023. Two choices behind these: German women's 60 is a special women's
+  pension, counted because the FT's French lines only match with it; Denmark's age is its public
+  pension age, without its early-retirement benefit (efterløn). These ages still need a check by
+  someone who knows the pension laws.
 - **Data:** AMECO (GDP, debt, interest rates); the legal pension ages of Belgium, Germany and
   Denmark since 1983 ([`data/ALL_statutory_pension_ages.csv`](data/ALL_statutory_pension_ages.csv),
   one row per change, each with an official source); pension spending and population as in graph 2.

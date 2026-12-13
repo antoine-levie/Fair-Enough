@@ -74,8 +74,8 @@ BOND_RATE_CODE = "BEL.1.1.0.0.ILN"        # 10-year government bond rate, used b
 COLOURS = {"Actual": style.RED, "Pension 2 years later": style.BLUE, "Pension 4 years later": style.BLUE_LIGHT,
            "With German pension ages": style.BLUE, "With Danish pension ages": style.BLUE_LIGHT}
 
-TITLE = ("With Denmark's pension ages since 1983, Belgium's debt would be 85% of GDP\n"
-         "instead of 108%; with Germany's, it would hardly change (107%)")
+TITLE = ("With Denmark's pension ages since 1983, Belgium's debt would be 82% of GDP\n"
+         "instead of 108%; with Germany's, only a little lower (103%)")
 SUBTITLE = "Belgian government debt as a % of GDP: actual vs if following other countries' pension ages"
 # As little text on the chart as the FT's; the details (the ages, each country's legal ages, what
 # is held fixed) are in README.md
