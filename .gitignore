@@ -8,5 +8,9 @@ venv/
 .DS_Store
 ~$*
 
-# raw downloads used only by data/scripts/ (too large for GitHub)
-data/raw/
+# editors
+.vscode/
+.idea/
+
+# raw downloads used only by the data_prep scripts (too large for GitHub), in any topic folder
+**/data/raw/

@@ -32,7 +32,7 @@ DATA     see pension_model.py: pension spending (OECD, Eurostat, Study Committee
          Pension Service, PensionStat, social security Datawarehouse)
 OUTPUT   output/graph_2_lifetime_benefits_vs_contributions/  (the graph, plus
          how_it_works_two_lives.png: the same calculation shown for two generations, to explain the method)
-RUN      python3 graph_2_lifetime_benefits_vs_contributions.py
+RUN      python3 code/graph_2_lifetime_benefits_vs_contributions.py
 """
 
 import pandas as pd
@@ -136,6 +136,7 @@ def two_lives():
 # =============================================================================================
 
 def main():
+    """Make graph 2 and its explainer picture: save the numbers as CSV, draw, save as PNG and PDF."""
     print("Graph 2: lifetime pension benefits vs contributions, by year of birth")
     data = get_data()
     style.save_table(data, OUT, "lifetime_benefits_vs_contributions")

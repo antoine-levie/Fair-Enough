@@ -16,7 +16,6 @@ WHAT IS IN HERE
   Axes                     plot_area() where the chart goes, style_axes() gridlines and ticks
   Lines                    line_chart() the standard chart: one line per column, labelled at the end
                            label_line_ends(), draw_breaks()
-  Small panels             small_multiples() one small chart per column
   Saving                   save() PNG + PDF, save_table() CSV with the numbers behind the chart
 
 Positions on the figure are in "figure coordinates": 0 = left/bottom edge, 1 = right/top edge.
@@ -44,10 +43,10 @@ BACKGROUND = "#FFF1E5"     # warm cream, like the FT; use "white" for a paper
 INK = "#33302E"            # main text
 INK_SOFT = "#66605C"       # subtitles, axis numbers, notes
 GRID = "#E3D5C8"           # horizontal gridlines
-OTHERS_GREY = "#D3C4B7"    # lines in the background (e.g. the other groups in small panels)
 FONTS = ["Helvetica Neue", "Helvetica", "Arial", "Liberation Sans", "DejaVu Sans"]  # first one found is used
 FORMATS = ["png", "pdf"]   # each chart is saved in these formats
-OUTPUT_DIR = Path(__file__).resolve().parent / "output"   # each chart gets a subfolder in here
+# pensions/output/ (this file is in pensions/code/); each chart gets a subfolder in it
+OUTPUT_DIR = Path(__file__).resolve().parent.parent / "output"
 
 # The FT convention: older people and pensions in reds, younger people and everything else in blues.
 RED, RED_DARK, RED_LIGHT = "#CE2D3F", "#8E0E2B", "#E0475A"
@@ -67,6 +66,7 @@ def readable(colour, min_contrast=3.0):
     """A colour for *text*: the same colour, darkened step by step until it is easy to read on
     the background (contrast at least 3:1). Pale line colours stay pale; their labels don't."""
     def luminance(rgb):
+        """Relative luminance of an (r, g, b) colour, 0 = black, 1 = white (the WCAG formula)."""
         lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]
         return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
     rgb, bg = list(to_rgb(colour)), luminance(to_rgb(BACKGROUND))
@@ -251,44 +251,6 @@ def line_chart(values, colours, title, subtitle, note, source, y_step=5, y_range
     if label_ends:
         label_line_ends(ax, values, colours)
     return fig, ax
-
-
-# =============================================================================================
-# SMALL PANELS
-# =============================================================================================
-
-def small_multiples(values, colours, title, subtitle, note, source, y_step=5, breaks=(),
-                    n_cols=3, value_format="{:.1f}"):
-    """One small chart per column of `values`: that column in colour, the others in grey
-    behind it, and its latest value at the end. All panels share the same scales."""
-    n_rows = -(-len(values.columns) // n_cols)                # rounds up
-    fig = new_figure(9, 2.9 * n_rows + 2.0)
-    top = header(fig, title, subtitle, colours)
-    notes_top = footer(fig, note, source, width_chars=140)
-    area_top, area_bottom, left, right = top + 0.01, notes_top + 0.02, 0.06, 0.985
-    cell_h, cell_w = (area_top - area_bottom) / n_rows, (right - left) / n_cols
-    room_title, room_years = 0.05, 0.04                      # inside each cell
-    years = list(values.dropna(how="all").index)
-    y_range = nice_range(values, y_step)
-    for i, name in enumerate(values.columns):
-        row, col = divmod(i, n_cols)
-        ax = fig.add_axes([left + col * cell_w + 0.012,
-                           area_top - (row + 1) * cell_h + room_years,
-                           cell_w - 0.035,
-                           cell_h - room_years - room_title])
-        style_axes(ax, (min(years), max(years)), y_range, y_step, tick_size=9)
-        if col > 0:
-            ax.set_yticklabels([])
-        draw_breaks(ax, breaks, labelled=False)
-        for other in values.columns:
-            if other != name:
-                ax.plot(values.index, values[other], color=OTHERS_GREY, lw=1.2, zorder=2)
-        ax.plot(values.index, values[name], color=colours[name], lw=2.4, solid_capstyle="round", zorder=3)
-        ax.set_title(name, loc="left", fontsize=12, fontweight="bold", color=readable(colours[name]), pad=6)
-        last = values[name].last_valid_index()
-        ax.text(last + 0.6, values.at[last, name], value_format.format(values.at[last, name]),
-                color=readable(colours[name]), fontsize=9, va="center", clip_on=False)
-    return fig
 
 
 # =============================================================================================

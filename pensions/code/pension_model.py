@@ -80,7 +80,7 @@ NATIONAL_AGE_HELD_BACK_TO = 1983
 # they live on a household-rate or survivor's pension. In this accounting that difference cancels
 # out (fewer pensioners, but each receives more), as long as it is the same for every generation;
 # while the workers, which the official ratio would scale, are already right.
-# load_data.be_workers_per_pensioner() and check_graphs.py compare the two.
+# load_data.be_workers_per_pensioner() works out the official ratio, to compare (not used here).
 SCALE_TO_NATIONAL_EMPLOYMENT = True
 
 
@@ -92,8 +92,8 @@ def pension_spending():
     """Pension spending as % of GDP, one value per year from FIRST_YEAR to LAST_YEAR.
 
     1980-1994   OECD SOCX: public old-age and survivors' cash benefits
-    1995-2024   Eurostat ESSPROS: old-age pensions (including early, "anticipated" old-age
-                pensions, which only Spain has) and survivors' pensions
+    1995-2024   Eurostat ESSPROS: old-age pensions and survivors' pensions (early, "anticipated"
+                old-age pensions are left out: see the comment in the code)
     2025-2070   the official projection: Study Committee on Ageing (July 2026, all pensions)
     Where the sources overlap they agree within about 0.2 points. Before 1980: the 1960-1980
     path (Planning Bureau + National Bank), joined to the 1980 value. After 2070: the 2070 value.

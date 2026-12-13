@@ -1,6 +1,6 @@
 """
-_make_extracts.py - how the Eurostat, OECD, AMECO and Planning Bureau files in data/ were made
-==============================================================================================
+make_extracts.py - how the Eurostat, OECD, AMECO and Planning Bureau files in data/ were made
+=============================================================================================
 
 You do NOT need to run this to make the graphs: the small files it writes are already in data/.
 It is kept so anyone can see (and redo) exactly how they were cut from the full downloads.
@@ -9,7 +9,7 @@ Some full downloads are large (government spending by function is ~100 MB), too 
 So this script keeps only the rows the graphs use. Columns and format are unchanged: each small
 file looks exactly like the original, just shorter. Where to download each full file: data/README.md.
 
-RUN      python3 data/scripts/_make_extracts.py <folder with the full downloads>
+RUN      python3 code/data_prep/make_extracts.py <folder with the full downloads>
          (the paths in EXTRACTS below are inside that folder; default: data/raw/)
 """
 
@@ -19,7 +19,7 @@ from pathlib import Path
 
 import pandas as pd
 
-DATA = Path(__file__).resolve().parent.parent                       # data/
+DATA = Path(__file__).resolve().parents[2] / "data"                 # data/ (this file is in code/data_prep/)
 FULL = Path(sys.argv[1]) if len(sys.argv) > 1 else DATA / "raw"     # the full downloads
 
 # file to write -> (file in the full data folder, {column: value to keep, ...})
@@ -50,7 +50,8 @@ EXTRACTS = {
 }
 
 
-if __name__ == "__main__":
+def main():
+    """Write each file in EXTRACTS to data/: the whole download, or only the rows asked for."""
     for new_name, (original, keep) in EXTRACTS.items():
         source = FULL / original
         if not keep:                                   # whole file
@@ -62,3 +63,7 @@ if __name__ == "__main__":
             table.to_csv(DATA / new_name, index=False)
         size_kb = (DATA / new_name).stat().st_size / 1000
         print(f"  {new_name:40s} {size_kb:8.0f} kB   from {original}")
+
+
+if __name__ == "__main__":
+    main()

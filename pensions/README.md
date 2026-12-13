@@ -1,0 +1,218 @@
+# Fair Enough? Three pension charts for Belgium
+
+In November 2026 the *Financial Times* published "How pensions ate the state" (John Burn-Murdoch,
+20 November 2026), with three charts on France, Spain and the UK. This folder rebuilds those
+three charts for **Belgium**, following the FT's method as closely as we could. It holds the code,
+the data and the finished charts behind the second post of the *Fair Enough?* series.
+
+Everything runs from the files in this folder: no downloads, no API keys. From the repository's
+top folder:
+
+```bash
+pip install -r requirements.txt
+python3 pensions/code/make_all_graphs.py
+```
+
+That makes the three charts in `pensions/output/` (PNG, PDF, and a CSV with every number in the chart),
+then runs 18 checks on the numbers (see [Checks](#checks)).
+
+The charts themselves carry only a title, one line of method and their sources, like the FT's.
+Everything else (definitions, assumptions, the choices we made and why) is in this README.
+
+## The three charts
+
+### 1. Pensions against everything else the state does
+
+![Graph 1](output/graph_1_pensions_vs_other_spending/pensions_vs_other_spending.png)
+
+Belgium spent **18.8%** of all government spending on old age in 2024, up from 13.8% in 2001.
+Education, transport, police, defence and housing *together* took 23.2%. In the FT's chart, France
+and Spain already spend more on pensions than on all five combined; Belgium does not, yet.
+
+- **Data:** Eurostat `gov_10a_exp`, government spending by function (COFOG), general government.
+  Old age = COFOG 10.2 only, as in the FT (survivors' pensions are left out). Police and housing
+  are the whole COFOG divisions 03 and 06, as the FT does.
+- **Code:** [`code/graph_1_pensions_vs_other_spending.py`](code/graph_1_pensions_vs_other_spending.py)
+- **Words that cover more than they say:** "police" is all of public order and safety, so it
+  includes courts, prisons and fire services; "housing" is all of housing and community amenities,
+  so it includes water supply and street lighting. That is how the FT's numbers come out.
+- **Transport in 2005** includes a one-off capital transfer of about €7 billion. **2024** figures are
+  provisional.
+- **Limit:** Eurostat's detailed Belgian figures start in 2001, so the chart starts in 2001
+  (the FT's French and Spanish panels start in 1995). Eurostat requires that level of detail only
+  from 2001, and the National Bank and the OECD have no Belgian figures before it either.
+
+### 2. What each generation gets back for what it paid in
+
+![Graph 2](output/graph_2_lifetime_benefits_vs_contributions/lifetime_benefits_vs_contributions.png)
+
+Belgians born in the 1950s get back about **1.6 times** what they paid in for pensions (1.62 on
+average; 1.75 for those born in 1947). Those born around 2000 get back 1.07–1.10 times. Each decade of birth gets a
+worse deal than the one before.
+
+How it works, as in the FT: treat pensions as pay-as-you-go. Each year, the people in work pay in
+exactly what that year's pensioners receive. Every worker pays the same share of the average wage;
+every pensioner receives the same amount. Follow each year of birth through its life and add up
+what it paid and what it received, every amount counted in average wages of its own year
+("discounted by wage growth"). The ratio falls for younger generations for two reasons: they pay in
+while pension spending is higher (11.8% of GDP on average while those born in 2000 work, against
+8.7% for those born in 1947), and they draw their pension when there are fewer workers per
+pensioner (1.58 for those born in 2000, against 2.02 for those born in 1947). This picture shows the calculation for two generations:
+
+![How graph 2 works](output/graph_2_lifetime_benefits_vs_contributions/how_it_works_two_lives.png)
+
+- **Data:** pension spending (Planning Bureau and National Bank 1960–1979, see below; OECD SOCX
+  1980–1994; Eurostat ESSPROS 1995–2024; the Study Committee on Ageing's projection 2025–2070, held
+  at its 2070 level after that); population (Eurostat to 2025, then the Federal Planning
+  Bureau's projection to 2081); people in work (Eurostat Labour Force Survey, AMECO, scaled to the Study
+  Committee's employment figures); the age at which Belgians start drawing a pension (see below).
+- **Code:** [`code/graph_2_lifetime_benefits_vs_contributions.py`](code/graph_2_lifetime_benefits_vs_contributions.py)
+  and [`code/pension_model.py`](code/pension_model.py), where every assumption is written down with its reason.
+
+**Pension spending before 1980.** People born in the 1940s and 1950s started paying in during the
+1960s, but the OECD series starts in 1980. Before that we use an older Belgian series of all public
+pensions: the Federal Planning Bureau's Planning Paper 83 (1997) for employees and the self-employed
+in 1960–1969, plus civil servants from the State's pensions budget (National Bank of Belgium
+Bulletins), and Planning Paper 31 (1988) for all three groups in 1970–1980. It rises from 4.45% of
+GDP in 1960 to 8.61% in 1980. The OECD gives 9.07% for 1980: it counts more benefits (civil
+servants' survivors' pensions, local government pensions, the guaranteed income for older people)
+and divides by today's revised, larger GDP. So we keep the older series' path and scale it to meet
+the OECD's 1980 value (every year × 1.054), instead of letting spending jump by half a point of GDP
+in 1980. Holding spending at its 1980 level instead, as a first version did, gives 1.59 for the
+1950s; keeping the older numbers with a step in 1980 gives 1.63. Born 1960 and later: no change.
+The series is [`data/BE_pensions_1960_1980.csv`](data/BE_pensions_1960_1980.csv).
+
+**The age at which pensions start.** Everyone above this age counts as a pensioner. It comes from
+the official counts of pensioners by age group, compared with the population of the same age:
+
+| Years | Source | Value |
+|---|---|---|
+| 2019–2025 | PensionStat.be: everyone with a Belgian legal pension, all three schemes | 63.0 (2019) to 63.3 (2025) |
+| 2006–2018 | Federal Pension Service yearbooks (employees and self-employed), plus the people with a civil-service pension only, from the social security Datawarehouse (KSZ-BCSS) | 62.1 (2006) to 63.0 (2018) |
+| 1983–2005 | held at its 2006 value | 62.1 |
+| before 1983 | OECD effective labour market exit age | |
+| after 2025 | rises with the legal pension age: 66 in 2025, 67 in 2030 | |
+
+### 3. Debt, if Belgium had followed other countries' pension ages
+
+![Graph 3](output/graph_3_debt_with_later_pension_age/debt_with_later_pension_age.png)
+
+With Denmark's pension ages since 1983, Belgian government debt would be **85% of GDP** in 2025
+instead of 108% (€145 billion less). With Germany's it would hardly change (107%): German legal
+ages were close to Belgium's for most of the period.
+
+The FT's recipe: push the age at which Belgians start drawing a pension (the one in graph 2: 62.1
+in 2006, 63.3 in 2025) back by part of the gap between the other country's legal pension age and
+Belgium's, never by less than zero. The youngest pensioners drop out, so
+pension spending falls by the same share as the number of pensioners. Each year's saving lowers
+the debt, and a lower debt means less interest to pay. GDP, taxes and all other spending stay as
+they were.
+
+- **Legal ages**, from which anyone can draw a pension: Belgium 65 for men, 60 for women rising to
+  65 in 1997–2009, 66 from 2025; Germany 65, 60 for women until 2000, rising to 66; Denmark 67, 65
+  from 2004, back to 67 in 2023.
+- **Data:** AMECO (GDP, debt, interest rates); the legal pension ages of Belgium, Germany and
+  Denmark since 1983 ([`data/ALL_statutory_pension_ages.csv`](data/ALL_statutory_pension_ages.csv),
+  one row per change, each with an official source); pension spending and population as in graph 2.
+- **Code:** [`code/graph_3_debt_with_later_pension_age.py`](code/graph_3_debt_with_later_pension_age.py)
+- **The share of the gap, 0.34:** the FT does not say how much of the gap in legal ages it applies.
+  We ran the same model for France with legal ages and tried every share. One share for both lines
+  comes closest at 0.34: on average 3.1 points of GDP from the FT's German line and 1.5 from its
+  Danish line (each line alone fits best at 0.40 and 0.32, within 1.4 and 0.9 points). With the full
+  gap the model is 30 and 65 points away. We do not know why the FT's lines imply about a third.
+
+## Where the data come from
+
+All public, all official. Every file, with its years, link and the rows kept, is listed in
+[`data/README.md`](data/README.md).
+
+| Source | What we take from it | Charts |
+|---|---|---|
+| [Eurostat](https://ec.europa.eu/eurostat/data/database) | Government spending by function (`gov_10a_exp`); pension spending (`spr_exp_pens`); population by age (`demo_pjan`) and its projection (`proj_25np`); employment rates by age (`lfsa_ergan`) | 1, 2, 3 |
+| Federal Planning Bureau, Planning Papers 31 (1988) and 83 (1997); National Bank of Belgium, Bulletins 1960–1970 | Public pension spending 1960–1980 | 2 |
+| [OECD](https://www.oecd.org/en/data.html) | Pension spending 1980–1994 (Social Expenditure Database, SOCX); the age people leave work (Pensions at a Glance) | 2, 3 |
+| [European Commission, AMECO](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en) | GDP, employment, government debt, interest rates | 2, 3 |
+| [Federal Planning Bureau, Study Committee on Ageing](https://www.plan.be/fr/donn%C3%A9es/rapport-annuel-de-juillet-2026-du-comite-detude) (July 2026) | Pension spending projection to 2070; employment 2000–2070 | 2, 3 |
+| [Federal Planning Bureau and Statbel](https://www.plan.be/fr/donn%C3%A9es/perspectives-de-population-2025-2080) (February 2026) | Population by single age, 1992–2081 (the official projection from 2026) | 2, 3 |
+| [Federal Pension Service](https://www.sfpd.fgov.be/fr/centre-de-connaissances/statistiques/statistiques-salaries), yearbooks 2006–2025 | Pensioners by age group (employees and self-employed) | 2, 3 |
+| [PensionStat.be](https://www.pensionstat.be/fr/chiffres-cles/pension-legale/pensionnes) (Federal Pension Service and Sigedis) | Everyone with a Belgian legal pension, all three schemes, by age group, 2019–2025 | 2, 3 |
+| [Social security Datawarehouse (KSZ-BCSS)](https://sami.ksz-bcss.fgov.be/samigc/) | People with a civil-service pension, by age group, 2005–2019 (queried by hand) | 2, 3 |
+| Pension laws of Belgium, Germany and Denmark | Legal pension ages since 1983, one official source per row in [`data/ALL_statutory_pension_ages.csv`](data/ALL_statutory_pension_ages.csv) | 3 |
+
+## How close is this to the FT?
+
+To test the method, the same code was also run for France, Spain and the UK and the results
+compared with the FT's own lines, read off its charts. Those test runs used a multi-country
+version of this code that is not part of this repository. The results:
+
+- **Graph 1:** with the whole COFOG divisions for police and housing, our French and Spanish shares
+  match the FT's panels within 0.3 and 0.6 points of spending every year.
+- **Graph 2:** our lines have the FT's shape for all three countries; the average gap to the FT's
+  line is 0.03 (France), 0.11 (Spain) and 0.08 (UK) on the ratio.
+- **Graph 3:** the FT drew it for France only; see the share of the gap above.
+
+## What the model leaves out
+
+The model is as simple as the FT's, on purpose:
+
+- All pensioners in a year receive the same amount; all workers pay the same. There are no
+  pension rules, careers, or differences between schemes.
+- Pension spending before 1980 comes from older Planning Bureau figures, scaled to the OECD's 1980
+  level; after 2070 it is held at the projected 2070 level.
+- Graph 3 changes only pension spending. In reality, people working longer would also pay more
+  taxes (the effect would be larger), and some would draw other benefits instead (smaller).
+- Belgians leave work earlier than they start drawing a pension (OECD exit age 61.5 in 2024),
+  so the age used here is not the age at which people stop working.
+
+## Files
+
+```
+code/              all the Python code
+  data_prep/       how some data files were made from the raw downloads (not needed to run the charts)
+data/              all the data, already downloaded and cut to Belgium
+output/            the charts (PNG, PDF) and the numbers behind them (CSV)
+```
+
+| File | What it does |
+|---|---|
+| [`code/make_all_graphs.py`](code/make_all_graphs.py) | Makes the three charts, then runs the checks |
+| `code/graph_1_…py`, `code/graph_2_…py`, `code/graph_3_…py` | One file per chart: SETTINGS (titles, choices), DATA (the numbers), DRAW (the chart) |
+| [`code/pension_model.py`](code/pension_model.py) | What graphs 2 and 3 share: pension spending, the pension age, pensioners and workers by age, every year 1960–2110 |
+| [`code/load_data.py`](code/load_data.py) | Reads every file in `data/` |
+| [`code/chart_style.py`](code/chart_style.py) | The look of the charts (colours, fonts, titles, notes) |
+| [`code/check_graphs.py`](code/check_graphs.py) | 18 checks, see below |
+| [`code/data_prep/`](code/data_prep) | `make_extracts.py` cuts the large Eurostat, OECD and AMECO downloads to the rows used; `read_sfp_statistics.py` and `read_pensionstat.py` read the Pension Service yearbooks (PDF) and PensionStat's workbook into CSV |
+| [`data/`](data) | All the data, already downloaded and cut to Belgium. Sources: [`data/README.md`](data/README.md) |
+| `output/` | The charts and their numbers |
+
+Every code file starts with a short description of what it does, its data, what it writes and how
+to run it. Each graph can also be made on its own, e.g.
+`python3 pensions/code/graph_2_lifetime_benefits_vs_contributions.py`. All paths in this README and
+in the code (`code/`, `data/`, `output/`) are inside the `pensions/` folder.
+
+## Checks
+
+`code/check_graphs.py` rebuilds numbers in a different way and compares. It prints PASS or FAIL for
+each of 18 checks. Among them:
+
+- every number quoted in a title is what the chart's data says;
+- graph 1's shares, rebuilt straight from the Eurostat file without `load_data.py`;
+- the pay-as-you-go rule holds every year (pensioners receive what workers pay in);
+- pension spending 1960–1979 is the older series scaled to meet the OECD's 1980 value, with no step;
+- the data read from the Pension Service yearbooks add up (every row's total), and PensionStat's
+  January 2025 count is the total on its website;
+- the age at which pensions start, rebuilt for 2020 from the yearbooks and the Datawarehouse,
+  lands within 0.05 years of PensionStat's 2020 value (a year not used to fit it);
+- actual debt matches AMECO's own debt ratio.
+
+If you change a setting and a title stops being true, its check fails: then change the title.
+
+## Credits and licence
+
+The charts, their questions and the method are John Burn-Murdoch's, in the *Financial Times*,
+20 November 2026. This repository is not affiliated with the FT. The charts are drawn in a similar
+newspaper style so that readers can compare them with the originals.
+
+The code and text in this repository are dedicated to the public domain under CC0 1.0 (see
+[`LICENSE`](../LICENSE)). The data files in `data/` come from the public sources listed in
+[`data/README.md`](data/README.md) and remain under their publishers' terms.

@@ -1,6 +1,6 @@
 """
-load_data.py - reads every data file the graphs use, from the data/ folder next to this file
-============================================================================================
+load_data.py - reads every data file the graphs use, from pensions/data/
+========================================================================
 
 Each graph script asks this file for exactly the numbers it needs and gets back a table with
 one row per year (and, for population and employment, one column per age).
@@ -29,14 +29,15 @@ WHAT IS IN HERE
 Eurostat flags (letters next to a number): b = break in series, p = provisional, e = estimate.
 """
 
+import re
 from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-HERE = Path(__file__).resolve().parent
-DATA_DIR = HERE / "data"           # if you move the data, put the full path here instead
+PENSIONS = Path(__file__).resolve().parent.parent     # the pensions/ folder (this file is in pensions/code/)
+DATA_DIR = PENSIONS / "data"           # if you move the data, put the full path here instead
 
 FILES = {
     # Eurostat
@@ -52,10 +53,10 @@ FILES = {
     # Graph 3: legal pension ages (Belgium, Germany, Denmark), from the laws
     "statutory_pension_ages": "ALL_statutory_pension_ages.csv",
     # Pensioners by age group, Federal Pension Service yearbooks 2006-2025
-    # (data/scripts/_read_sfp_statistics.py)
+    # (made by code/data_prep/read_sfp_statistics.py)
     "sfp_beneficiaries":     "BE_sfp_beneficiaries_by_age.csv",
     # Pensioners in all three schemes (civil servants too), each person counted once, January
-    # 2019-2025, from PensionStat.be (data/scripts/_read_pensionstat.py)
+    # 2019-2025, from PensionStat.be (made by code/data_prep/read_pensionstat.py)
     "pensionstat":           "BE_pensionstat_pensioners.csv",
     # People with a civil-service retirement pension by age group, 31 December 2005-2019, from the
     # social security Datawarehouse (queried by hand: CAPTCHA)
@@ -88,6 +89,9 @@ def path_of(name):
 
 @lru_cache(maxsize=None)          # read each file only once, even if several graphs use it
 def _read_eurostat_csv(name):
+    """The whole Eurostat file `name` (a key of FILES) as a long table: one column per dimension
+    (codes only, lower case), then year, value and flag. If the file holds several countries,
+    only Belgium's rows are kept."""
     table = pd.read_csv(path_of(name), dtype=str)
     # column names: "TIME_PERIOD" -> "time_period", "geo: Geopolitical entity" -> "geo"
     table.columns = [c.split(":")[0].strip().lower() for c in table.columns]
@@ -146,6 +150,8 @@ def eurostat(name, columns, **filters):
 # TIME_PERIOD and OBS_VALUE.
 
 def _read_oecd_csv(name):
+    """The whole OECD file `name` (a key of FILES) as a long table, with the code columns named
+    in upper case (REF_AREA, MEASURE, ...) and two added columns: year and value."""
     table = pd.read_csv(path_of(name), dtype=str)
     table.columns = [c.split(":")[0].strip() for c in table.columns]
     for code in ("REF_AREA", "MEASURE", "SEX", "TIME_PERIOD", "OBS_VALUE"):   # e.g. "ref_area" -> "REF_AREA"
@@ -178,6 +184,7 @@ def oecd_socx(**filters):
 
 @lru_cache(maxsize=None)
 def _read_ameco():
+    """The whole AMECO file: one row per series (indexed by its CODE), one column per year."""
     return pd.read_csv(path_of("ameco"), dtype=str).set_index("CODE")
 
 
@@ -358,10 +365,10 @@ def age_drawing_pension_from_sfp():
 def _sfp_retirement_by_group():
     """The yearbooks' retirement pensioners on 1 January, {year: {(first age, last age): number}},
     5-year age groups only ("60 à 64 ans" -> (60, 64); "moins de 20 ans" -> (15, 19))."""
-    import re
     table = pd.read_csv(path_of("sfp_beneficiaries"))
 
     def ages_in(group):
+        """A yearbook age group as (first age, last age); the open groups are taken as 15-... and ...-99."""
         n = [int(x) for x in re.findall(r"\d+", group)]
         if group.startswith("moins de"):
             return 15, n[0] - 1
@@ -388,7 +395,7 @@ def _age_from_profile(drawing, people):
 
 def pensionstat_pensioners():
     """Belgium: people with a legal pension in January 2019-2025, all three schemes, each person
-    counted once (data/_read_pensionstat.py). Columns: year, pension_type (PR = retirement pension,
+    counted once (code/data_prep/read_pensionstat.py). Columns: year, pension_type (PR = retirement pension,
     PS = survivor's pension only, PR_PS = both), residence (BRU, FLA, WAL; ETR = abroad),
     age_group, schemes, number."""
     return pd.read_csv(path_of("pensionstat"))
@@ -497,8 +504,9 @@ def be_employment():
 
 def be_workers_per_pensioner():
     """Workers per pensioner, 2000-2070: the Belgian counterpart of the French pension council's
-    (COR) contributors per retiree. Used as a comparison (check_graphs.py), not in the model:
-    see NATIONAL_EMPLOYMENT in pension_model.py for why.
+    (COR) contributors per retiree. Not used by the charts or the checks: it is kept so the
+    official ratio can be compared with the model's (see SCALE_TO_NATIONAL_EMPLOYMENT in
+    pension_model.py for why the model does not use it).
       Workers     employment ("Emploi", sheet "marché du travail") in the Study Committee on
                   Ageing's file, thousands, 2000-2070.
       Pensioners  people with a retirement pension, each counted once. The Committee's file gives
@@ -529,7 +537,7 @@ def statutory_pension_age(oecd_code=None):
     each time the age changes; between two rows the age moves in a straight line (a reform
     raises it cohort by cohort). `oecd_code`: BEL, DEU, DNK; none = Belgium."""
     oecd_code = oecd_code or "BEL"
-    table = pd.read_csv(DATA_DIR / FILES["statutory_pension_ages"], comment="#")
+    table = pd.read_csv(path_of("statutory_pension_ages"), comment="#")
     table.columns = [str(c).strip().lower() for c in table.columns]
     table = table[table["country"].astype(str).str.strip().str.upper() == oecd_code]
     if table.empty:

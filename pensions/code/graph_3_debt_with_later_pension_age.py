@@ -36,7 +36,7 @@ WHICH "LATER" (SETTINGS)
 DATA     AMECO: GDP, government debt, implicit interest rate (from 1996; before that the
          10-year bond rate); pension spending, population and pension age as in pension_model.py
 OUTPUT   output/graph_3_debt_with_later_pension_age/
-RUN      python3 graph_3_debt_with_later_pension_age.py
+RUN      python3 code/graph_3_debt_with_later_pension_age.py
 """
 
 import textwrap
@@ -152,6 +152,7 @@ def get_data(age_measure=AGE_MEASURE, share=SHARE_OF_THE_GAP):
 # =============================================================================================
 
 def main():
+    """Make graph 3: save its numbers as CSV, then draw it and save it as PNG and PDF."""
     print("Graph 3: debt if the pension had started later")
     data = get_data()
     style.save_table(data, OUT, "debt_with_later_pension_age")

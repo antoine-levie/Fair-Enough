@@ -1,6 +1,6 @@
 """
-_read_sfp_statistics.py - Belgian pensioners by age, from the Federal Pension Service's yearbooks
-=================================================================================================
+read_sfp_statistics.py - Belgian pensioners by age, from the Federal Pension Service's yearbooks
+================================================================================================
 
 The Federal Pension Service (SFP, before 2016 the Office national des pensions) publishes every
 year a "Statistique annuelle des bénéficiaires de prestations": everyone it pays a pension to on
@@ -35,7 +35,7 @@ OUTPUT   data/BE_sfp_beneficiaries_by_age.csv: one row per year and age group
 You do NOT need to run this: its output file is already in data/.
 RUN      pip install pymupdf
          put the PDFs in data/raw/ (or give their folder after the script name), then
-         python3 data/scripts/_read_sfp_statistics.py
+         python3 code/data_prep/read_sfp_statistics.py
 """
 
 import re
@@ -45,7 +45,7 @@ from pathlib import Path
 import pandas as pd
 import pymupdf
 
-DATA = Path(__file__).resolve().parent.parent                       # data/
+DATA = Path(__file__).resolve().parents[2] / "data"                 # data/ (this file is in code/data_prep/)
 HERE = Path(sys.argv[1]) if len(sys.argv) > 1 else DATA / "raw"     # where the PDFs are
 OUT = DATA / "BE_sfp_beneficiaries_by_age.csv"
 FIRST_EDITION = 2006            # same table layout from this edition on (see above)
@@ -98,6 +98,7 @@ def read_table(page):
 
 
 def main():
+    """Read the age table from every yearbook in the folder, check that each row adds up, save the CSV."""
     rows = []
     for path in sorted(HERE.glob("*statistique*20*.pdf")):
         edition = int(re.search(r"(20\d\d)", path.name).group(1))

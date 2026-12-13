@@ -16,7 +16,7 @@ DATA     Eurostat gov_10a_exp: government spending by function (COFOG), general 
          For Belgium, the detailed functions (e.g. police, old age) start in 2001 (the FT's
          France and Spain start in 1995).
 OUTPUT   output/graph_1_pensions_vs_other_spending/
-RUN      python3 graph_1_pensions_vs_other_spending.py
+RUN      python3 code/graph_1_pensions_vs_other_spending.py
 """
 
 import pandas as pd
@@ -87,6 +87,7 @@ def get_data():
 # =============================================================================================
 
 def main():
+    """Make graph 1: save its numbers as CSV, then draw it and save it as PNG and PDF."""
     print("Graph 1: pensions vs other spending")
     data = get_data()
     data["All five combined"] = data[list(OTHERS)].sum(axis=1)

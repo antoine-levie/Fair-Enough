@@ -1,15 +1,13 @@
 """
 check_graphs.py - checks the numbers behind the three graphs
 ============================================================
-RUN      python3 check_graphs.py        (after making the graphs; make_all_graphs.py runs it)
+RUN      python3 code/check_graphs.py        (after making the graphs; make_all_graphs.py runs it)
 
 Each check prints PASS or FAIL. The checks read the CSVs the graphs saved and compare them with
 numbers rebuilt in a different way (plain pandas on the raw files, a second source, or a rule the
 model must obey). The titles quote numbers, so each title has a check: if you change a setting
 and a title stops being true, its check fails; then change the title.
 """
-
-from pathlib import Path
 
 import pandas as pd
 
@@ -18,11 +16,12 @@ import graph_1_pensions_vs_other_spending as graph_1_settings
 import load_data as ld
 import pension_model as pm
 
-DATA = Path(__file__).resolve().parent / "data"
-results = []
+DATA = ld.DATA_DIR      # pensions/data/
+results = []            # True / False for every check run, for the count at the end
 
 
 def check(description, ok):
+    """Record one check and print it as PASS or FAIL with its description."""
     results.append(ok)
     print(f"  {'PASS' if ok else 'FAIL'}  {description}")
 
@@ -37,6 +36,7 @@ def saved(folder, name):
 
 
 def graph_1():
+    """Graph 1: its shares rebuilt straight from the Eurostat file, and the numbers in its title."""
     print("Graph 1: pensions vs other spending")
     table = saved("graph_1_pensions_vs_other_spending", "pensions_vs_other_spending")
     if table is None:
@@ -60,6 +60,8 @@ def graph_1():
 
 
 def graph_2():
+    """Graph 2: the pay-as-you-go rule, the data read from the yearbooks, PensionStat and the
+    Datawarehouse, the pension age, the workers, spending before 1980, and the title's numbers."""
     print("Graph 2: lifetime benefits vs contributions")
     table = saved("graph_2_lifetime_benefits_vs_contributions", "lifetime_benefits_vs_contributions")
     if table is None:
@@ -83,7 +85,7 @@ def graph_2():
     age = ld.age_drawing_pension_from_sfp().loc[2016:2024]
     check(f"Age at which Belgians start drawing a pension, from the yearbooks, 2016-2024: "
           f"{age.min():.2f}-{age.max():.2f} (Partena: about 63.8; limit 0.3 away)", (age - 63.8).abs().max() <= 0.3)
-    # PensionStat (all three schemes), as read by data/_read_pensionstat.py: January 2025 must be the
+    # PensionStat (all three schemes), as read by code/data_prep/read_pensionstat.py: January 2025 must be the
     # 2,674,520 pensioners PensionStat gives on its page; and civil servants start their pension
     # earlier, so the age counting them must be below the yearbooks' age in every year
     once = ld.pensionstat_pensioners()
@@ -144,6 +146,8 @@ def graph_2():
 
 
 def graph_3():
+    """Graph 3: actual debt against AMECO's own ratio, the title's numbers, and the 'what if'
+    lines never above the actual one."""
     print("Graph 3: debt with a later pension age")
     table = saved("graph_3_debt_with_later_pension_age", "debt_with_later_pension_age")
     if table is None:
@@ -164,6 +168,7 @@ def graph_3():
 
 
 def main():
+    """Run every check and print how many passed."""
     print("Checks for Belgium")
     graph_1()
     graph_2()
