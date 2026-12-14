@@ -1,6 +1,6 @@
 """
-make_all_graphs.py - makes the three graphs, then checks them
-=============================================================
+make_all_graphs.py - makes the four graphs, then checks them
+============================================================
 RUN      python3 code/make_all_graphs.py      (in the pensions/ folder; it also works from anywhere else)
 OUTPUT   output/graph_<n>_<name>/ for each graph (PNG, PDF and the numbers as CSV)
 
@@ -9,16 +9,18 @@ To leave one out, put a # in front of its line in GRAPHS.
 Paths in these files (code/, data/, output/) are inside the pensions/ folder.
 """
 
-# the three chart scripts, and the checks run after them (all in this folder)
+# the chart scripts (graphs 1-3 after the FT; graph 4 is ours), and the checks run after them (all in this folder)
 import check_graphs
 import graph_1_pensions_vs_other_spending
 import graph_2_lifetime_benefits_vs_contributions
 import graph_3_debt_with_later_pension_age
+import graph_4_people_in_work_per_older_person
 
 GRAPHS = [
     graph_1_pensions_vs_other_spending,
     graph_2_lifetime_benefits_vs_contributions,
     graph_3_debt_with_later_pension_age,
+    graph_4_people_in_work_per_older_person,
 ]
 
 # each graph module has a main() that makes its chart; the checks then read the saved CSVs

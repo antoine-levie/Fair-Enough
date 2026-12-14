@@ -1,6 +1,6 @@
 """
-chart_style.py - the newspaper look shared by the three charts
-==============================================================
+chart_style.py - the newspaper look shared by the charts
+========================================================
 
 The charts rebuild three Financial Times charts for Belgium, so they are drawn in a similar
 newspaper style (cream background, reds for pensions and older people, blues for the rest).

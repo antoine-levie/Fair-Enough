@@ -1,9 +1,10 @@
-# Fair Enough? Three pension charts for Belgium
+# Fair Enough? Pension charts for Belgium
 
 In November 2026 the *Financial Times* published "How pensions ate the state" (John Burn-Murdoch,
 20 November 2026), with three charts on France, Spain and the UK. This folder rebuilds those
 three charts for **Belgium**, following the FT's method as closely as we could. It holds the code,
-the data and the finished charts behind the second post of the *Fair Enough?* series.
+the data and the finished charts behind the second post of the *Fair Enough?* series. A fourth
+chart, not in the FT's piece, shows how many people are in work for every person aged 65 or over.
 
 Everything runs from the files in this folder: no downloads, no API keys. From the repository's
 top folder:
@@ -13,7 +14,7 @@ pip install -r requirements.txt
 python3 pensions/code/make_all_graphs.py
 ```
 
-That makes the three charts in `pensions/output/` (PNG, PDF, and a CSV with every number in the chart),
+That makes the four charts in `pensions/output/` (PNG, PDF, and a CSV with every number in the chart),
 then runs 18 checks on the numbers (see [Checks](#checks)).
 
 The charts themselves carry only a title, one line of method and their sources, like the FT's.
@@ -126,6 +127,35 @@ they were.
   Danish line (each line alone fits best at 0.40 and 0.32, within 1.4 and 0.9 points). With the full
   gap the model is 30 and 65 points away. We do not know why the FT's lines imply about a third.
 
+## One more chart (not the FT's)
+
+### 4. How many people work for every person aged 65 or over
+
+![Graph 4](output/graph_4_people_in_work_per_older_person/people_in_work_per_older_person.png)
+
+Belgium has **2.1 people in work** aged 20–64 for every person aged 65 or over, down from 3.1 in
+1960. The Federal Planning Bureau's projections give 1.6 by 2070. Counting everyone aged 20–64,
+working or not (the usual old-age dependency ratio, turned round), it goes from 4.9 (1960) to 2.9
+(2025) and 2.0 (2070).
+
+- **Why two lines:** pensions are paid each year out of what the people in work pay, so the lower
+  line is the one that matters for pensions. The gap between the lines is the 20–64s without a job:
+  students, unemployed people, people at home, early retirees. The share of 20–64s in work went
+  from about 64% in 1960 (an estimate, see below) to 72% in 2025, so the lower line fell less.
+- **Two versions:** to 2070 with the projections dashed (above), and to 2025, data years only
+  ([`people_in_work_per_older_person_to_2025.png`](output/graph_4_people_in_work_per_older_person/people_in_work_per_older_person_to_2025.png)).
+- **Data:** population and people in work as in graph 2. Population: Eurostat to 2025, then the
+  Federal Planning Bureau and Statbel's projection. People in work: the Labour Force Survey's
+  employment rates by age (1995–2025), scaled every year to the Study Committee on Ageing's count of
+  people in work, which also gives the projection to 2070. Only the split by age, to keep the
+  20–64s, is ours. **Before 1995** there is no survey: AMECO's total employment is spread over ages
+  as in 1995, so those years are an estimate.
+- **Why not workers per pensioner:** that needs the age at which pensions start, which is an
+  estimate before 1983 (see graph 2); such a line jumps in 1983, where the estimate meets the
+  measured ages. Counting everyone aged 65 or over needs no pension age.
+- **Code:** [`code/graph_4_people_in_work_per_older_person.py`](code/graph_4_people_in_work_per_older_person.py).
+  Its titles are written from its data by the code, so they need no separate check.
+
 ## Where the data come from
 
 All public, all official. Every file, with its years, link and the rows kept, is listed in
@@ -133,12 +163,12 @@ All public, all official. Every file, with its years, link and the rows kept, is
 
 | Source | What we take from it | Charts |
 |---|---|---|
-| [Eurostat](https://ec.europa.eu/eurostat/data/database) | Government spending by function (`gov_10a_exp`); pension spending (`spr_exp_pens`); population by age (`demo_pjan`) and its projection (`proj_25np`); employment rates by age (`lfsa_ergan`) | 1, 2, 3 |
+| [Eurostat](https://ec.europa.eu/eurostat/data/database) | Government spending by function (`gov_10a_exp`); pension spending (`spr_exp_pens`); population by age (`demo_pjan`) and its projection (`proj_25np`); employment rates by age (`lfsa_ergan`) | 1, 2, 3, 4 |
 | Federal Planning Bureau, Planning Papers 31 (1988) and 83 (1997); National Bank of Belgium, Bulletins 1960–1970 | Public pension spending 1960–1980 | 2 |
 | [OECD](https://www.oecd.org/en/data.html) | Pension spending 1980–1994 (Social Expenditure Database, SOCX); the age people leave work (Pensions at a Glance) | 2, 3 |
-| [European Commission, AMECO](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en) | GDP, employment, government debt, interest rates | 2, 3 |
-| [Federal Planning Bureau, Study Committee on Ageing](https://www.plan.be/fr/donn%C3%A9es/rapport-annuel-de-juillet-2026-du-comite-detude) (July 2026) | Pension spending projection to 2070; employment 2000–2070 | 2, 3 |
-| [Federal Planning Bureau and Statbel](https://www.plan.be/fr/donn%C3%A9es/perspectives-de-population-2025-2080) (February 2026) | Population by single age, 1992–2081 (the official projection from 2026) | 2, 3 |
+| [European Commission, AMECO](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en) | GDP, employment, government debt, interest rates | 2, 3, 4 |
+| [Federal Planning Bureau, Study Committee on Ageing](https://www.plan.be/fr/donn%C3%A9es/rapport-annuel-de-juillet-2026-du-comite-detude) (July 2026) | Pension spending projection to 2070; employment 2000–2070 | 2, 3, 4 |
+| [Federal Planning Bureau and Statbel](https://www.plan.be/fr/donn%C3%A9es/perspectives-de-population-2025-2080) (February 2026) | Population by single age, 1992–2081 (the official projection from 2026) | 2, 3, 4 |
 | [Federal Pension Service](https://www.sfpd.fgov.be/fr/centre-de-connaissances/statistiques/statistiques-salaries), yearbooks 2006–2025 | Pensioners by age group (employees and self-employed) | 2, 3 |
 | [PensionStat.be](https://www.pensionstat.be/fr/chiffres-cles/pension-legale/pensionnes) (Federal Pension Service and Sigedis) | Everyone with a Belgian legal pension, all three schemes, by age group, 2019–2025 | 2, 3 |
 | [Social security Datawarehouse (KSZ-BCSS)](https://sami.ksz-bcss.fgov.be/samigc/) | People with a civil-service pension, by age group, 2005–2019 (queried by hand) | 2, 3 |
@@ -180,9 +210,9 @@ output/            the charts (PNG, PDF) and the numbers behind them (CSV)
 
 | File | What it does |
 |---|---|
-| [`code/make_all_graphs.py`](code/make_all_graphs.py) | Makes the three charts, then runs the checks |
-| `code/graph_1_…py`, `code/graph_2_…py`, `code/graph_3_…py` | One file per chart: SETTINGS (titles, choices), DATA (the numbers), DRAW (the chart) |
-| [`code/pension_model.py`](code/pension_model.py) | What graphs 2 and 3 share: pension spending, the pension age, pensioners and workers by age, every year 1960–2110 |
+| [`code/make_all_graphs.py`](code/make_all_graphs.py) | Makes the four charts, then runs the checks |
+| `code/graph_1_…py` to `code/graph_4_…py` | One file per chart: SETTINGS (titles, choices), DATA (the numbers), DRAW (the chart) |
+| [`code/pension_model.py`](code/pension_model.py) | What graphs 2, 3 and 4 share: pension spending, the pension age, pensioners and workers by age, every year 1960–2110 |
 | [`code/load_data.py`](code/load_data.py) | Reads every file in `data/` |
 | [`code/chart_style.py`](code/chart_style.py) | The look of the charts (colours, fonts, titles, notes) |
 | [`code/check_graphs.py`](code/check_graphs.py) | 18 checks, see below |
