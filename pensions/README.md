@@ -98,34 +98,69 @@ the official counts of pensioners by age group, compared with the population of 
 
 ![Graph 3](output/graph_3_debt_with_later_pension_age/debt_with_later_pension_age.png)
 
-With Denmark's pension ages since 1983, Belgian government debt would be **82% of GDP** in 2025
-instead of 108% (€167 billion less). With Germany's it would be only a little lower (103%, €31
-billion less): German legal ages were close to Belgium's for most of the period, except from 1991
-to mid-1997, when Belgian men could retire from 60.
+Belgian government debt in 2025 if Belgium had followed another country's legal pension ages since
+1983 (actual: 108% of GDP):
 
-The FT's recipe: push the age at which Belgians start drawing a pension (the one in graph 2: 62.1
-in 2006, 63.3 in 2025) back by part of the gap between the other country's legal pension age and
-Belgium's, never by less than zero. The youngest pensioners drop out, so
-pension spending falls by the same share as the number of pensioners. Each year's saving lowers
-the debt, and a lower debt means less interest to pay. GDP, taxes and all other spending stay as
-they were.
+| With the pension ages of | Debt in 2025 | Difference |
+|---|---|---|
+| France | **131% of GDP** | €148 billion more |
+| Germany | **104% of GDP** | €26 billion less |
+| Denmark | **82% of GDP** | €167 billion less |
+
+France's legal age is lower than Belgium's (60 until 2011, 62 years 9 months today), so with French
+ages Belgians would have drawn their pension earlier and the debt would be higher. German legal ages
+were close to Belgium's for most of the period, except from 1991 to mid-1997, when Belgian men could
+retire from 60. Denmark's was 67 for most of it.
+
+**How it works.** We start from the age at which Belgians really start drawing a pension (the one in
+graph 2: 62.1 in 2006, 63.3 in 2025) and move it by about a third of the gap between the other
+country's legal pension age and Belgium's. If pensions start later, the youngest pensioners drop out
+and pension spending falls by the same share as the number of pensioners; if they start earlier, it
+rises. Each year's saving lowers the debt, and a lower debt means less interest to pay. GDP, taxes and
+all other spending stay as they were.
+
+#### Why only a third of the gap?
+
+When a country raises its legal pension age by a year, people don't retire a full year later. Many
+still leave early, for example after a long career. So we count only part of the gap.
+
+*Example:* in 1983 Denmark's legal age was 67 and Belgium's was 62.5 on average (65 for men, 60 for
+women), a gap of 4.5 years. We assume that Belgians would have started their pension 1.5 years later,
+not 4.5.
+
+- **Where the number comes from.** The FT doesn't say how much of the gap it applies. We ran the same
+  model for France and tried every share. One share for both of the FT's lines comes closest at
+  **0.34**: on average 3.1 points of GDP from its German line and 1.5 from its Danish line (each line
+  alone fits best at 0.40 and 0.32, within 1.4 and 0.9 points). With the full gap the model is 30 and
+  65 points away. So the third is our reading of the FT's chart, not something the FT states.
+- **Does it fit what people really do?** Yes. [Turner and Morgavi (OECD, 2021)](https://doi.org/10.3326/pse.45.2.4)
+  estimate that one more year of legal pension age raises the average retirement age by 2.4 to 5
+  months, depending on the model; earlier studies found about 2 months. A third of a year is 4 months.
+- **It matters a lot.** Belgian debt in 2025, as % of GDP, for other shares:
+
+| Share of the gap | French ages | German ages | Danish ages |
+|---|---|---|---|
+| **A third (0.34), used here** | **131** | **104** | **82** |
+| Half | 142 | 102 | 70 |
+| All of it (everyone follows the legal age) | 178 | 96 | 35 |
+
+To try another share, change `SHARE_OF_THE_GAP` in the code.
+
+#### Data and choices
 
 - **Legal ages**, from which anyone can draw a pension: Belgium 65 for men (60 from January 1991 to
   June 1997: a flexible age from 60 with no career condition, law of 20 July 1990), 60 for women rising to
-  65 in 1997–2009, 66 from 2025; Germany 65, 60 for women until 2000, rising to 66; Denmark 67, 65
-  from 2004, back to 67 in 2023. Two choices behind these: German women's 60 is a special women's
-  pension, counted because the FT's French lines only match with it; Denmark's age is its public
-  pension age, without its early-retirement benefit (efterløn). These ages still need a check by
-  someone who knows the pension laws.
-- **Data:** AMECO (GDP, debt, interest rates); the legal pension ages of Belgium, Germany and
+  65 in 1997–2009, 66 from 2025; France 60, rising from 2011 to 62 in 2017 and 62 years 9 months in
+  2026; Germany 65, 60 for women until 2000, rising to 66; Denmark 67, 65 from 2004, back to 67 in
+  2023. Three choices behind these: France's age is a minimum, and people with a short career get a
+  lower pension before 67; German women's 60 is a special women's pension, counted because the FT's
+  French lines only match with it; Denmark's age is its public pension age, without its
+  early-retirement benefit (efterløn). These ages still need a check by someone who knows the pension
+  laws.
+- **Data:** AMECO (GDP, debt, interest rates); the legal pension ages of Belgium, France, Germany and
   Denmark since 1983 ([`data/ALL_statutory_pension_ages.csv`](data/ALL_statutory_pension_ages.csv),
   one row per change, each with an official source); pension spending and population as in graph 2.
 - **Code:** [`code/graph_3_debt_with_later_pension_age.py`](code/graph_3_debt_with_later_pension_age.py)
-- **The share of the gap, 0.34:** the FT does not say how much of the gap in legal ages it applies.
-  We ran the same model for France with legal ages and tried every share. One share for both lines
-  comes closest at 0.34: on average 3.1 points of GDP from the FT's German line and 1.5 from its
-  Danish line (each line alone fits best at 0.40 and 0.32, within 1.4 and 0.9 points). With the full
-  gap the model is 30 and 65 points away. We do not know why the FT's lines imply about a third.
 
 ## One more chart (not the FT's)
 
@@ -133,7 +168,7 @@ they were.
 
 ![Graph 4](output/graph_4_people_in_work_per_older_person/people_in_work_per_older_person.png)
 
-Belgium has **2.1 people in work** aged 20–64 for every person aged 65 or over, down from 3.1 in
+Belgium has **2.1 people working** (aged 20–64) for every person aged 65 or over, down from 3.1 in
 1960. The Federal Planning Bureau's projections give 1.6 by 2070. Counting everyone aged 20–64,
 working or not (the usual old-age dependency ratio, turned round), it goes from 4.9 (1960) to 2.9
 (2025) and 2.0 (2070).
@@ -172,7 +207,7 @@ All public, all official. Every file, with its years, link and the rows kept, is
 | [Federal Pension Service](https://www.sfpd.fgov.be/fr/centre-de-connaissances/statistiques/statistiques-salaries), yearbooks 2006–2025 | Pensioners by age group (employees and self-employed) | 2, 3 |
 | [PensionStat.be](https://www.pensionstat.be/fr/chiffres-cles/pension-legale/pensionnes) (Federal Pension Service and Sigedis) | Everyone with a Belgian legal pension, all three schemes, by age group, 2019–2025 | 2, 3 |
 | [Social security Datawarehouse (KSZ-BCSS)](https://sami.ksz-bcss.fgov.be/samigc/) | People with a civil-service pension, by age group, 2005–2019 (queried by hand) | 2, 3 |
-| Pension laws of Belgium, Germany and Denmark | Legal pension ages since 1983, one official source per row in [`data/ALL_statutory_pension_ages.csv`](data/ALL_statutory_pension_ages.csv) | 3 |
+| Pension laws of Belgium, France, Germany and Denmark | Legal pension ages since 1983, one official source per row in [`data/ALL_statutory_pension_ages.csv`](data/ALL_statutory_pension_ages.csv) | 3 |
 
 ## How close is this to the FT?
 
@@ -184,7 +219,7 @@ version of this code that is not part of this repository. The results:
   match the FT's panels within 0.3 and 0.6 points of spending every year.
 - **Graph 2:** our lines have the FT's shape for all three countries; the average gap to the FT's
   line is 0.03 (France), 0.11 (Spain) and 0.08 (UK) on the ratio.
-- **Graph 3:** the FT drew it for France only; see the share of the gap above.
+- **Graph 3:** the FT drew it for France only; see [why only a third of the gap](#why-only-a-third-of-the-gap).
 
 ## What the model leaves out
 

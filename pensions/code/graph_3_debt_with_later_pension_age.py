@@ -4,8 +4,8 @@ graph_3_debt_with_later_pension_age.py
 FT chart: "France's debt to GDP ratio would be far lower if its pension age had followed peer
           countries" (government debt, % of GDP: actual vs if following other countries' pension ages)
 
-Belgian version: Belgian government debt since 1983, actual and if Belgium had followed German or
-Danish pension ages, the FT's two peers for France.
+Belgian version: Belgian government debt since 1983, actual and if Belgium had followed French,
+German or Danish pension ages (Germany and Denmark are the FT's two peers for France).
 
 METHOD (the FT's)
   1. Start from who actually draws a pension: everyone above the age at which Belgians start
@@ -24,10 +24,11 @@ METHOD (the FT's)
 WHICH "LATER" (SETTINGS)
   Each line in SCENARIOS is either a number of years (e.g. 2 = always two years later than the
   Belgian age), or an OECD country code (e.g. "DEU" = German pension ages, as in the FT): then
-  x = that country's age minus Belgium's, year by year, never below 0. Which age is set by
+  x = that country's age minus Belgium's, year by year (negative = the pension starts earlier,
+  as with France's lower legal age). Which age is set by
   AGE_MEASURE: "statutory" = the legal pension age (data/ALL_statutory_pension_ages.csv: Belgium,
-  Germany, Denmark) or "exit_age" = the OECD effective labour market exit age (what people
-  actually do; data/BE_oecd_pensions_at_a_glance.csv, which would need Germany and Denmark added).
+  France, Germany, Denmark) or "exit_age" = the OECD effective labour market exit age (what people
+  actually do; data/BE_oecd_pensions_at_a_glance.csv, which would need the other countries added).
   SHARE_OF_THE_GAP applies only part of that gap (1 = all of it).
   The FT's recipe: legal ages and about a third of the gap. Run for France, the same model comes
   closest to both of the FT's French lines with 0.34 of the gap (on average 3.1 points of GDP from
@@ -56,7 +57,8 @@ START_YEAR = 1983           # first year with a later pension age (the FT starts
 END_YEAR = 2025             # last year shown (in the AMECO file of November 2026, 2025 is actual)
 
 # name of the line -> years later (a number) or an OECD country code (see the top of this file)
-SCENARIOS = {"With German pension ages": "DEU",           # the FT's recipe, with the FT's peers
+SCENARIOS = {"With French pension ages": "FRA",           # the FT's recipe, with the FT's peers and France
+             "With German pension ages": "DEU",
              "With Danish pension ages": "DNK"}
 
 # For a country code in SCENARIOS: which age to compare, and how much of the gap to apply.
@@ -72,19 +74,20 @@ INTEREST_CODE = "BEL.1.0.0.0.AYIGD"       # interest paid, % of last year's debt
 BOND_RATE_CODE = "BEL.1.1.0.0.ILN"        # 10-year government bond rate, used before 1996
 
 COLOURS = {"Actual": style.RED, "Pension 2 years later": style.BLUE, "Pension 4 years later": style.BLUE_LIGHT,
-           "With German pension ages": style.BLUE, "With Danish pension ages": style.BLUE_LIGHT}
+           "With French pension ages": style.BLUE_DARK, "With German pension ages": style.BLUE,
+           "With Danish pension ages": style.BLUE_LIGHT}
 
-TITLE = ("With Denmark's pension ages since 1983, Belgium's debt would be 82% of GDP\n"
-         "instead of 108%; with Germany's, only a little lower (103%)")
+TITLE = ("With Denmark's pension ages, Belgium's debt would be 82% of GDP\n"
+         "instead of 108%; with France's, it would be 131%")
 SUBTITLE = "Belgian government debt as a % of GDP: actual vs if following other countries' pension ages"
 # As little text on the chart as the FT's; the details (the ages, each country's legal ages, what
 # is held fixed) are in README.md
-NOTE = ("The 'what if' lines push back the age at which Belgians start drawing a pension by "
+NOTE = ("The 'what if' lines move the age at which Belgians start drawing a pension by "
         + ("about a third of" if abs(SHARE_OF_THE_GAP - 1 / 3) < 0.05 else
            "the whole" if SHARE_OF_THE_GAP == 1 else f"{SHARE_OF_THE_GAP:g} times")
         + " the gap in "
         + ("legal pension ages" if AGE_MEASURE == "statutory" else "the ages at which people stop working")
-        + " (the FT's method). Lower debt also means lower interest payments.")
+        + " since 1983. Interest payments change too.")
 SOURCE = "Sources: AMECO, Eurostat, Federal Pension Service, pension laws. After the FT graphic by John Burn-Murdoch"
 
 
@@ -94,13 +97,13 @@ SOURCE = "Sources: AMECO, Eurostat, Federal Pension Service, pension laws. After
 
 def years_later(setting, years, age_measure=AGE_MEASURE, share=SHARE_OF_THE_GAP):
     """How many years later the pension starts, for each year: a number gives that number every
-    year; a country code gives share x (that country's age - Belgium's), never below 0, with the
-    age measured as set by age_measure ("exit_age" or "statutory")."""
+    year; a country code gives share x (that country's age - Belgium's), with the age measured as
+    set by age_measure ("exit_age" or "statutory"). Below 0 = the pension starts earlier."""
     if isinstance(setting, (int, float)):
         return pd.Series(float(setting), index=years)
     age = {"exit_age": ld.exit_age, "statutory": ld.statutory_pension_age}[age_measure]
     gap = share * (age(setting) - age())
-    return gap.reindex(years).interpolate().bfill().ffill().clip(lower=0)
+    return gap.reindex(years).interpolate().bfill().ffill()
 
 
 def interest_rate(years):
@@ -162,7 +165,7 @@ def main():
     lines = data[list(labels)].rename(columns=labels)
     colours = {labels[name]: COLOURS[name] for name in labels}
     fig, ax = style.line_chart(lines, colours, TITLE, SUBTITLE, NOTE, SOURCE, y_step=20,
-                               y_range=(0, 140), x_range=(START_YEAR, END_YEAR))
+                               y_range=(0, 160), x_range=(START_YEAR, END_YEAR))
     for name in lines.columns:                       # a dot at the end of each line, as in the FT
         ax.plot([END_YEAR], [lines.at[END_YEAR, name]], "o", color=colours[name], markersize=5, zorder=4)
     style.save(fig, OUT, "debt_with_later_pension_age")

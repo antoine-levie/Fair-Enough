@@ -535,7 +535,7 @@ def statutory_pension_age(oecd_code=None):
     """The legislated pension age, one value per year (the average over the year; men and women
     averaged where they differ), from data/ALL_statutory_pension_ages.csv. That file has one row
     each time the age changes; between two rows the age moves in a straight line (a reform
-    raises it cohort by cohort). `oecd_code`: BEL, DEU, DNK; none = Belgium."""
+    raises it cohort by cohort). `oecd_code`: BEL, FRA, DEU, DNK; none = Belgium."""
     oecd_code = oecd_code or "BEL"
     table = pd.read_csv(path_of("statutory_pension_ages"), comment="#")
     table.columns = [str(c).strip().lower() for c in table.columns]

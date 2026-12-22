@@ -147,7 +147,7 @@ def graph_2():
 
 def graph_3():
     """Graph 3: actual debt against AMECO's own ratio, the title's numbers, and the 'what if'
-    lines never above the actual one."""
+    lines on the right side of the actual one."""
     print("Graph 3: debt with a later pension age")
     table = saved("graph_3_debt_with_later_pension_age", "debt_with_later_pension_age")
     if table is None:
@@ -157,14 +157,17 @@ def graph_3():
     ratio = ameco.loc["BEL.1.0.319.0.UDGGL", [str(y) for y in table.index]].astype(float).values
     gap = abs(table["Actual"].values - ratio).max()
     check(f"Actual debt matches AMECO's own % of GDP (largest gap {gap:.2f} points)", gap < 0.1)
-    wanted = {"Actual": 108, "With Danish pension ages": 82, "With German pension ages": 103}
+    wanted = {"Actual": 108, "With Danish pension ages": 82, "With French pension ages": 131,
+              "With German pension ages": 104}
     got = {line: table.at[2025, line] for line in wanted if line in table.columns}
     check("Title: debt 2025 " + ", ".join(f"{line.lower()} {v:.1f}%" for line, v in got.items())
-          + " (title says 108, 82, 103)", {k: round(v) for k, v in got.items()} == wanted)
-    lower = [c for c in table.columns if c.endswith("debt lower by (bn euro)")]
-    # with another country's ages the gap is 0 in years when that country's age was not higher
-    check("Every 'what if' line is at or below the actual line, and below it at the end",
-          (table[lower] >= 0).all().all() and (table[lower].iloc[-1] > 0).all())
+          + " (title says 108, 82, 131; the text 104)", {k: round(v) for k, v in got.items()} == wanted)
+    # France's legal ages are lower than Belgium's (more debt), Germany's and Denmark's mostly higher (less)
+    lower = {c: table[f"With {c} pension ages: debt lower by (bn euro)"] for c in ("French", "German", "Danish")}
+    check("The line with French ages ends above the actual line and is never below it; with German and "
+          "Danish ages, the other way round",
+          (lower["French"] <= 0).all() and lower["French"].iloc[-1] < 0
+          and all((lower[c] >= 0).all() and lower[c].iloc[-1] > 0 for c in ("German", "Danish")))
 
 
 def main():

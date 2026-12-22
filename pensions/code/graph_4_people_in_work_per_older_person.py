@@ -37,12 +37,12 @@ LAST_DATA_YEAR = 2025                    # projections from the next year on
 VERSIONS = {2070: "people_in_work_per_older_person",              # last year shown -> file name
             LAST_DATA_YEAR: "people_in_work_per_older_person_to_2025"}
 
-EVERYONE, IN_WORK = "Everyone\naged 20–64", "In work"
+EVERYONE, IN_WORK = "Everyone\naged 20–64", "Working"
 COLOURS = {EVERYONE: style.BLUE_LIGHT, IN_WORK: style.BLUE_MID}
 SUBTITLE = "People aged 20–64 for every person aged 65 or over"
-NOTE = "People in work before 1995: an estimate from total employment and the 1995 age profile."
-NOTE_PROJECTION = ("Dashed: projections of the Federal Planning Bureau (population, with Statbel; people in "
-                   "work, Study Committee on Ageing). ")
+NOTE = "People working before 1995: an estimate from total employment and the 1995 age profile."
+NOTE_PROJECTION = ("Dashed: projections of the Federal Planning Bureau (population, with Statbel; people "
+                   "working, Study Committee on Ageing). ")
 SOURCE = "Sources: Eurostat, Statbel, Federal Planning Bureau, AMECO; own calculations"
 
 
@@ -75,7 +75,7 @@ def draw(values, last_year, name):
     """One version of the chart, from 1960 to last_year. The title's numbers come from the data."""
     shown = values.loc[:last_year]
     in_work = values[IN_WORK]
-    title = (f"Belgium has {{{IN_WORK}:{one_decimal(in_work[LAST_DATA_YEAR])} people in work}} for every person "
+    title = (f"Belgium has {{{IN_WORK}:{one_decimal(in_work[LAST_DATA_YEAR])} people working}} for every person "
              f"aged 65 or over,\ndown from {one_decimal(in_work[1960])} in 1960")
     note = NOTE
     projection = last_year > LAST_DATA_YEAR
