@@ -146,9 +146,32 @@ not 4.5.
 |---|---|---|---|
 | **A third (0.34), used here** | **131** | **104** | **82** |
 | Half | 142 | 102 | 70 |
-| All of it (everyone follows the legal age) | 178 | 96 | 35 |
+| All of it (every extra year counts in full) | 178 | 96 | 35 |
 
 To try another share, change `SHARE_OF_THE_GAP` in the code.
+
+#### What if Belgians had followed our own legal age?
+
+Belgium's legal pension age is 66, but Belgians start their pension at 63.3 on average, for example
+because they can retire early after a long career. If everyone had started exactly at our own legal age
+since 1983, debt in 2025 would be **89% of GDP instead of 108%**, about €120 billion less.
+
+This number isn't in the chart, because it is worked out differently. The chart assumes that a legal
+age one year higher makes people start their pension about four months later. Here, everyone starts
+exactly at the legal age. Worked out the same way, the other countries' legal ages give:
+
+| Everyone starts exactly at the legal age of | Debt in 2025, % of GDP |
+|---|---|
+| **Belgium** | **89** |
+| France | 156 |
+| Germany | 77 |
+| Denmark | 17 |
+
+Read these as a thought experiment, not as a forecast. Not everyone can work until the legal age, and
+some people would draw unemployment or sickness benefits instead of a pension. On the other hand,
+people who work longer also pay taxes and contributions for longer. Neither is counted here.
+
+To recalculate: `python3 pensions/code/what_if_legal_age_followed_exactly.py`.
 
 #### Data and choices
 
@@ -251,6 +274,7 @@ output/            the charts (PNG, PDF) and the numbers behind them (CSV)
 |---|---|
 | [`code/make_all_graphs.py`](code/make_all_graphs.py) | Makes the four charts, then runs the checks |
 | `code/graph_1_…py` to `code/graph_4_…py` | One file per chart: SETTINGS (titles, choices), DATA (the numbers), DRAW (the chart) |
+| [`code/what_if_legal_age_followed_exactly.py`](code/what_if_legal_age_followed_exactly.py) | An extra calculation for graph 3: debt if everyone had started their pension exactly at the legal age (no chart) |
 | [`code/pension_model.py`](code/pension_model.py) | What graphs 2, 3 and 4 share: pension spending, the pension age, pensioners and workers by age, every year 1960–2110 |
 | [`code/load_data.py`](code/load_data.py) | Reads every file in `data/` |
 | [`code/chart_style.py`](code/chart_style.py) | The look of the charts (colours, fonts, titles, notes) |
