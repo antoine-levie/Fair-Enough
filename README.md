@@ -30,6 +30,11 @@ python3 pensions/code/make_all_graphs.py
 The second line makes the pension charts in `pensions/output/` and then checks their numbers.
 Each topic's README explains its own steps.
 
+## Written with AI
+
+The code and the text in this repository were written with AI (Claude, made by Anthropic). The authors of
+the series chose the charts and made the decisions. All sources are listed, so anyone can check them.
+
 ## Licence
 
 The code and text in this repository are dedicated to the public domain under CC0 1.0 (see

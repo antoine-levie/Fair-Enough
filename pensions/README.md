@@ -6,6 +6,8 @@ three charts for **Belgium**, following the FT's method as closely as we could. 
 the data and the finished charts behind the second post of the *Fair Enough?* series. A fourth
 chart, not in the FT's piece, shows how many people are working for every person aged 65 or over.
 
+The code and this text were written with AI (see [Written with AI](../README.md#written-with-ai)).
+
 Everything runs from the files in this folder: no downloads, no API keys. From the repository's
 top folder:
 
