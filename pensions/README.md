@@ -64,6 +64,23 @@ pensioner (1.58 for those born in 2000, against 2.02 for those born in 1947). Th
 
 ![How graph 2 works](output/graph_2_lifetime_benefits_vs_contributions/how_it_works_two_lives.png)
 
+**In euros.** On average per person, at today's wage level:
+
+| Born in | Pays in | Gets back | Difference |
+|---|---|---|---|
+| 1950 | €328,000 | €553,000 | +€225,000 |
+| 1960 | €395,000 | €610,000 | +€215,000 |
+| 1970 | €483,000 | €633,000 | +€150,000 |
+| 1980 | €563,000 | €688,000 | +€125,000 |
+| 1990 | €600,000 | €682,000 | +€82,000 |
+| 2000 | €614,000 | €666,000 | +€52,000 |
+
+These are averages over everyone in the generation, whether they worked or not, and "pays in" includes
+the taxes that help pay for pensions. "At today's wage level" means that every amount is counted as a
+share of what a working person produced that year, and then turned into euros of 2025. So this is not
+the sum of the amounts on someone's payslips, and not anyone's own pension.
+Code: [`code/graph_2_in_euros.py`](code/graph_2_in_euros.py).
+
 - **Data:** pension spending (Planning Bureau and National Bank 1960–1979, see below; OECD SOCX
   1980–1994; Eurostat ESSPROS 1995–2024; the Study Committee on Ageing's projection 2025–2070, held
   at its 2070 level after that); population (Eurostat to 2025, then the Federal Planning
@@ -274,6 +291,7 @@ output/            the charts (PNG, PDF) and the numbers behind them (CSV)
 |---|---|
 | [`code/make_all_graphs.py`](code/make_all_graphs.py) | Makes the four charts, then runs the checks |
 | `code/graph_1_…py` to `code/graph_4_…py` | One file per chart: SETTINGS (titles, choices), DATA (the numbers), DRAW (the chart) |
+| [`code/graph_2_in_euros.py`](code/graph_2_in_euros.py) | An extra calculation for graph 2: what one person pays in and gets back on average, in euros (no chart) |
 | [`code/what_if_legal_age_followed_exactly.py`](code/what_if_legal_age_followed_exactly.py) | An extra calculation for graph 3: debt if everyone had started their pension exactly at the legal age (no chart) |
 | [`code/pension_model.py`](code/pension_model.py) | What graphs 2, 3 and 4 share: pension spending, the pension age, pensioners and workers by age, every year 1960–2110 |
 | [`code/load_data.py`](code/load_data.py) | Reads every file in `data/` |
