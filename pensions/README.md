@@ -4,7 +4,7 @@ In November 2026 the *Financial Times* published "How pensions ate the state" (J
 20 November 2026), with three charts on France, Spain and the UK. This folder rebuilds those
 three charts for **Belgium**, following the FT's method as closely as we could. It holds the code,
 the data and the finished charts behind the second post of the *Fair Enough?* series. A fourth
-chart, not in the FT's piece, shows how many people are in work for every person aged 65 or over.
+chart, not in the FT's piece, shows how many people are working for every person aged 65 or over.
 
 Everything runs from the files in this folder: no downloads, no API keys. From the repository's
 top folder:
