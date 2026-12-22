@@ -136,6 +136,8 @@ not 4.5.
 - **Does it fit what people really do?** Yes. [Turner and Morgavi (OECD, 2021)](https://doi.org/10.3326/pse.45.2.4)
   estimate that one more year of legal pension age raises the average retirement age by 2.4 to 5
   months, depending on the model; earlier studies found about 2 months. A third of a year is 4 months.
+  (They measure when people stop working, which is close to, but not the same as, when they start
+  drawing a pension.)
 - **It matters a lot.** Belgian debt in 2025, as % of GDP, for other shares:
 
 | Share of the gap | French ages | German ages | Danish ages |

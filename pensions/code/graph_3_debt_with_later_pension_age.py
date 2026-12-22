@@ -87,7 +87,7 @@ NOTE = ("The 'what if' lines move the age at which Belgians start drawing a pens
            "the whole" if SHARE_OF_THE_GAP == 1 else f"{SHARE_OF_THE_GAP:g} times")
         + " the gap in "
         + ("legal pension ages" if AGE_MEASURE == "statutory" else "the ages at which people stop working")
-        + " since 1983. Interest payments change too.")
+        + " since 1983 (the FT's method). Interest payments change too.")
 SOURCE = "Sources: AMECO, Eurostat, Federal Pension Service, pension laws. After the FT graphic by John Burn-Murdoch"
 
 
