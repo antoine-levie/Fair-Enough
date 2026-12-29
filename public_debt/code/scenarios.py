@@ -26,11 +26,11 @@ def greek_rate():
     return ld.ten_year_rates()["EL"][GREEK_YEAR] / 100
 
 
-def path(rates="official", effort=0.0, last=2050):
-    """Debt by year, % of GDP, from the end of 2026."""
+def path(rates="official", effort=0.0, last=2050, start=FIRST_YEAR):
+    """Debt by year, % of GDP, from the end of 2026. The effort begins in year `start`."""
     f = ld.official_forecast()
     debt = {FIRST_YEAR - 1: f.debt[FIRST_YEAR - 1]}
-    start = f.rate[FIRST_YEAR - 1]
+    first_rate = f.rate[FIRST_YEAR - 1]
     for y in range(FIRST_YEAR, last + 1):
         known = min(y, f.index[-1])
         official = f.debt[known - 1] * (1 + f.rate[known]) / (1 + f.growth[known]) - f.balance[known]
@@ -38,15 +38,30 @@ def path(rates="official", effort=0.0, last=2050):
         if rates == "official":
             rate = f.rate[known]
         else:
-            rate = start + (rates - start) * min((y - FIRST_YEAR + 1) / YEARS_TO_REFINANCE, 1)
-        debt[y] = debt[y - 1] * (1 + rate) / (1 + f.growth[known]) - f.balance[known] - effort + other
+            rate = first_rate + (rates - first_rate) * min((y - FIRST_YEAR + 1) / YEARS_TO_REFINANCE, 1)
+        debt[y] = debt[y - 1] * (1 + rate) / (1 + f.growth[known]) - f.balance[known] - (effort if y >= start else 0) + other
     return debt
 
 
-def effort_needed(target, by, rates="official"):
+def effort_needed(target, by, rates="official", start=FIRST_YEAR):
     """The extra effort, % of GDP every year, that brings the debt to `target` in year `by`."""
-    at_zero, at_one = path(rates, 0, by)[by], path(rates, 1, by)[by]
+    at_zero, at_one = path(rates, 0, by)[by], path(rates, 1, by, start)[by]
     return (at_zero - target) / (at_zero - at_one)                 # the debt is linear in the effort
+
+
+def deficit(year, rate, effort=0.0):
+    """The government deficit in `year`, interest included, % of GDP."""
+    f = ld.official_forecast()
+    known, first_rate = min(year, f.index[-1]), f.rate[FIRST_YEAR - 1]
+    average = first_rate + (rate - first_rate) * min((year - FIRST_YEAR + 1) / YEARS_TO_REFINANCE, 1)
+    interest = path(rate, effort, year - 1)[year - 1] * average / (1 + f.growth[known])
+    return interest - f.balance[known] - effort
+
+
+def effort_for_deficit(target, by, rate):
+    """The extra effort, % of GDP every year, that brings the deficit to `target` in year `by`."""
+    at_zero, at_one = deficit(by, rate, 0), deficit(by, rate, 1)
+    return (at_zero - target) / (at_zero - at_one)
 
 
 def euros_per_person(percent_of_gdp):

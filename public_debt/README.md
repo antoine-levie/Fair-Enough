@@ -12,7 +12,7 @@ pip install -r requirements.txt
 python3 public_debt/code/make_all_graphs.py
 ```
 
-That makes every chart in `public_debt/output/` (PNG, PDF, and a CSV with the numbers), then runs 25 checks.
+That makes every chart in `public_debt/output/` (PNG, PDF, and a CSV with the numbers), then runs 29 checks.
 
 **To change a chart**, open its file in `code/`: the settings (years, generations, periods, targets, rates) are at
 the top. The titles take their numbers from the data. Each chart can also be made on its own.
@@ -65,10 +65,11 @@ social security), after taking off what they owe each other.
 - **Rates:** new loans at 4.33% (Belgium, 23 December 2026) or 9.09% (Greece, average of 2010). The average rate on the debt gets
   there in ten years, because old loans are replaced little by little.
 - **Effort:** less spending or more taxes, the same share of GDP every year from 2027 to the target year. In euros per person,
-  children included, with the GDP and population of 2025.
+  children included, with the GDP and population of 2025: what it would feel like in today's economy.
 - **60% by 2030 is not an EU demand.** The treaties name 60% as the reference value; Belgium's current plan with the EU sets limits on
   spending over 2025–2031.
-- **Greek rates are a stress test, not a forecast.** Greece got rescue loans, so the average rate it really paid stayed near 5%.
+- **Greek rates are a stress test, not a forecast.** Greece got rescue loans, so the average rate it really paid on its
+  whole debt was never above 4.7% in 2010–2012.
 - **Not counted:** spending cuts and tax rises slow the economy, so the real effort would be larger.
 - With the Planning Bureau's own rates, the model gives the same results as the calculator on De Publieke Rekening.
 - Code: [`code/scenarios.py`](code/scenarios.py) (the model and its settings) and [`code/graph_4_what_it_would_take.py`](code/graph_4_what_it_would_take.py)
@@ -79,9 +80,22 @@ Code: [`code/extra_regions_neighbours_holders.py`](code/extra_regions_neighbours
 
 | Chart | Good to know |
 |---|---|
-| [Regions](output/extra_regions/regional_debt_per_resident.png) | Each regional government's own debt per resident, 1998–2024, not adjusted for prices. The federal debt is not split. Flanders' figure includes community tasks such as schools; for Wallonia and Brussels those belong to the French Community, given in the note. |
+| [Regions](output/extra_regions/regional_debt_per_resident.png) | Each regional government's own debt per resident, 1998–2024, in euros of 2025. The federal debt is not split. Flanders' figure includes community tasks such as schools; for Wallonia and Brussels those belong to the French Community, given in the note. |
 | [Neighbours](output/extra_neighbours/debt_of_neighbours.png) | Eurostat, 1995–2025; Denmark from 2000. |
 | [Who we owe](output/extra_who_we_owe/who_holds_the_debt.png) | National Bank, 1995–2025. |
+
+### Variants
+
+Other ways to show the same story (per person in work, the price of waiting, both EU norms and more), each with a short explanation:
+[`output/variants/`](output/variants).
+
+## Thanks to De Publieke Rekening
+
+[De Publieke Rekening](https://rekening.spiri.be) (SPIRI), by Kevin Spiritus, follows Belgium's public finances (in Dutch). We used it for:
+
+- the idea behind chart 3. The numbers are rebuilt from AMECO;
+- Belgium's interest rate of 23 December 2026 (4.33%), in chart 4 and the variants based on it;
+- checking our sums: the causes in chart 3 and the model behind chart 4 (`code/check_graphs.py`).
 
 ## Data
 

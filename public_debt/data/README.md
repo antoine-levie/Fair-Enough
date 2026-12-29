@@ -10,7 +10,9 @@ Everything the charts read. Downloaded in November and December 2026.
 | `BE_imf_public_finances.csv` | Debt from 1835, interest, revenue (used: debt 1960–1969, revenue 1970–1994, and a check) | 1, 2 | IMF, Public Finances in Modern History: https://www.imf.org/external/datamapper/ |
 | `DATA_FOR_MLT_NL.xlsx` | Outlook 2026–2031: debt, GDP, interest, balance | 4 | Federal Planning Bureau, June 2026: https://www.plan.be/nl/data/economische-vooruitzichten-mlt-2026-2031-juni-2026 |
 | `ALL_irt_lt_mcby_a.csv` | Interest rate on 10-year government loans | 4 | Eurostat `irt_lt_mcby_a` |
-| `ALL_gov_10dd_edpt1.csv` | Government debt of seven areas, % of GDP | neighbours | Eurostat `gov_10dd_edpt1` |
+| `ALL_gov_10a_main_interest.csv` | Interest paid by governments, % of GDP | variants | Eurostat `gov_10a_main` |
+| `EL_nama_10_gdp.csv` | GDP of Greece in euros | variants | Eurostat `nama_10_gdp` |
+| `ALL_gov_10dd_edpt1.csv` | Government debt of seven areas, % of GDP | neighbours, variants | Eurostat `gov_10dd_edpt1` |
 | `BE_nbb_debt_by_level.csv` | Debt by level of government, 1998–2025 | regions | National Bank of Belgium, NBB.Stat `DF_CGD` |
 | `BE_nbb_debt_communities_regions.csv` | Debt of each region and community, 1998–2025 | regions | NBB.Stat `DF_CGDS1312` |
 | `BE_nbb_population_regions.csv` | Average population by region, 1995–2024 | regions | NBB.Stat `DF_REGPOP` |

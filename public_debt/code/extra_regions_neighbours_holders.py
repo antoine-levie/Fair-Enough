@@ -15,11 +15,11 @@ def regions():
     colours = dict(zip(t.columns, (style.BLUE_LIGHT, style.RED, style.BLUE_DARK)))
     title = (f"Each region's own debt has grown fast: {{Brussels:€{round(t.Brussels[last], -2):,.0f}}} per resident in Brussels,\n"
              f"{{Wallonia:€{round(t.Wallonia[last], -2):,.0f}}} in Wallonia and {{Flanders:€{round(t.Flanders[last], -2):,.0f}}} in Flanders")
-    fig, _ = style.line_chart(t, colours, title, "Debt of the regional governments, euros per resident",
+    fig, _ = style.line_chart(t, colours, title, "Debt of the regional governments, euros of 2025 per resident",
                               "Not included: the federal debt (four fifths of the total), the municipalities, and the French Community "
                               f"(€{round(ld.regional_debt_per_resident()['French Community'][last], -2):,.0f} per resident of Wallonia and Brussels). "
-                              "Flanders' figure includes its community tasks, such as schools. Not adjusted for prices.",
-                              "Source: National Bank of Belgium; own calculations", y_step=2000, y_range=(0, 14000), y_format="{:,.0f}")
+                              f"Flanders' figure includes its community tasks, such as schools. Until {last}.",
+                              "Source: National Bank of Belgium, AMECO; own calculations", y_step=2000, y_range=(0, 14000), y_format="{:,.0f}")
     fig.axes[0].set_position([0.09, *fig.axes[0].get_position().bounds[1:2], 0.755, fig.axes[0].get_position().height])
     style.save(fig, out, "regional_debt_per_resident")
 

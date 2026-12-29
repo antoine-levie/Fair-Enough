@@ -12,9 +12,41 @@ import load_data as ld
 import scenarios as sc
 
 OUT = style.OUTPUT_DIR / "graph_4_what_it_would_take"
-BELGIUM, GREECE = "Belgian rates of today", f"Greek rates of {sc.GREEK_YEAR}"
+BELGIUM = "Belgian rates of today"
+GREECE = f"Stress test: {100 * sc.greek_rate():.0f}% rates, as in Greece in {sc.GREEK_YEAR}"
 COLOURS = {BELGIUM: style.BLUE_MID, GREECE: style.RED}
 SOURCE = "Sources: Federal Planning Bureau (June 2026), Eurostat, AMECO, rekening.spiri.be; own calculations"
+EFFORT = (f"Less spending or more taxes than planned, every year from {sc.FIRST_YEAR}, children counted. In today's terms: a fixed "
+          "share of GDP, turned into euros with the GDP and population of 2025.")
+RATES = (f"Rates on new loans: {100 * sc.BELGIAN_RATE:.1f}% (Belgium, December 2026) and {100 * sc.greek_rate():.1f}% (Greece, "
+         f"average of {sc.GREEK_YEAR}; Greece was later rescued).")
+LIMITS = f"Old loans are replaced over {sc.YEARS_TO_REFINANCE} years. The effect on the economy is not counted."
+
+
+def euros(x):
+    return f"€{round(x, -2):,.0f}"
+
+
+def bars(table, colours, title, subtitle, note, folder, name, left=0.29):
+    """Bars with the amount at the end. Several columns: one colour per column. One column: one colour per row."""
+    fig = style.new_figure(8, 6.8)
+    top = style.header(fig, title, subtitle, {"blue": style.BLUE_MID, "red": style.RED})
+    many, biggest = len(table.columns) > 1, table.values.max()
+    if many:
+        top = style.legend_row(fig, 0.03, top - 0.012, list(colours.items()))
+    ax = style.plot_area(fig, top - 0.02, style.footer(fig, note, SOURCE) + 0.03, left=left, right=0.93)
+    ax.axis("off")
+    ax.set_xlim(0, biggest * 1.08)
+    ax.set_ylim(len(table) - 0.45, -0.55)
+    ax.axvline(0, color=style.INK, lw=1)
+    for i, row in enumerate(table.index):
+        ax.text(-0.02, i, row, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=11, color=style.INK)
+        for k, column in enumerate(table.columns):
+            y, value = i + (k - (len(table.columns) - 1) / 2) * 0.36, table.loc[row, column]
+            colour = colours[column if many else row]
+            ax.barh(y, value, height=0.32 if many else 0.5, color=colour)
+            ax.text(value + biggest * 0.012, y, euros(value), va="center", fontsize=11.5, fontweight="bold", color=style.readable(colour))
+    style.save(fig, folder, name)
 
 
 def rates():
@@ -45,43 +77,22 @@ def main():
 
     r = rates()
     middle = eur.iloc[1]
-    title = (f"Getting the debt to {sc.TARGET}% by 2050 costs {{{BELGIUM}:€{round(middle[BELGIUM], -2):,.0f} per person a year}}.\n"
-             f"With {{{GREECE}:Greek interest rates}}, €{round(middle[GREECE], -2):,.0f}")
-    note = (f"Less spending or more taxes than planned, every year from {sc.FIRST_YEAR}, children counted; euros of 2025. "
-            f"Rates on new loans: {100 * r[BELGIUM]:.1f}% (Belgium, December 2026) and {100 * r[GREECE]:.1f}% (Greece, "
-            f"average of {sc.GREEK_YEAR}), reaching the whole debt after {sc.YEARS_TO_REFINANCE} years. "
-            "The effect of the effort on the economy is not counted.")
-    fig = style.new_figure(8, 6.6)
-    top = style.header(fig, title, "Extra effort needed, in euros per person per year", COLOURS)
-    top = style.legend_row(fig, 0.03, top - 0.012, list(COLOURS.items()))
-    ax = style.plot_area(fig, top - 0.02, style.footer(fig, note, SOURCE) + 0.03, left=0.29, right=0.93)
-    ax.set_facecolor(style.BACKGROUND)
-    ax.axis("off")
-    ax.set_xlim(0, eur.values.max() * 1.08)
-    ax.set_ylim(len(eur) - 0.45, -0.55)
-    ax.axvline(0, color=style.INK, lw=1)
-    for i, goal in enumerate(eur.index):
-        ax.text(-0.02, i, goal, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=11, color=style.INK)
-        for name, shift in ((BELGIUM, -0.18), (GREECE, 0.18)):
-            v = eur.loc[goal, name]
-            ax.barh(i + shift, v, height=0.32, color=COLOURS[name])
-            ax.text(v + eur.values.max() * 0.012, i + shift, f"€{round(v, -2):,.0f}", va="center", fontsize=11.5,
-                    fontweight="bold", color=style.readable(COLOURS[name]))
-    style.save(fig, OUT, "what_it_would_take")
+    title = (f"Getting the debt to {sc.TARGET}% by 2050 costs {{blue:{euros(middle[BELGIUM])} per person a year}}.\n"
+             f"With {{red:Greek rates of {sc.GREEK_YEAR}}}, {euros(middle[GREECE])}")
+    bars(eur, COLOURS, title, "Extra effort needed, in euros per person per year", f"{EFFORT} {RATES} {LIMITS}", OUT, "what_it_would_take")
 
     # the debt if nothing changes
-    history = ld.ameco("1.0.319.0.UDGGL").loc[2000:ld.LAST_DATA_YEAR]
-    last = 2040
-    lines = pd.DataFrame({n.replace(" rates", "\nrates"): {**history.to_dict(), **sc.path(x, 0, last)} for n, x in r.items()}).sort_index()
-    colours = {n.replace(" rates", "\nrates"): c for n, c in COLOURS.items()}
+    history, last = ld.ameco("1.0.319.0.UDGGL").loc[2000:ld.LAST_DATA_YEAR], 2040
+    names = {BELGIUM: "Belgian\nrates of today", GREECE: f"Greek\nrates of {sc.GREEK_YEAR}"}
+    lines = pd.DataFrame({names[n]: {**history.to_dict(), **sc.path(x, 0, last)} for n, x in r.items()}).sort_index()
     style.save_table(lines.rename(columns=lambda c: c.replace("\n", " ")), OUT, "debt_if_nothing_changes")
-    b, g = lines.columns
-    title = (f"If nothing changes, the debt reaches {{BE:{lines[b][last]:.0f}% of GDP}} by {last}.\n"
-             f"With {{EL:Greek interest rates}}, {lines[g][last]:.0f}%")
-    colours.update(BE=colours[b], EL=colours[g])
-    fig, ax = style.line_chart(lines, colours, title, "Belgian public debt, % of GDP", note.split(". ", 1)[1].split(" The effect")[0],
-                               SOURCE, y_step=50, y_range=(0, 250), breaks=[ld.LAST_DATA_YEAR + 1],
-                               break_labels={ld.LAST_DATA_YEAR + 1: "Scenarios"}, x_range=(2000, last))
+    colours = {names[n]: c for n, c in COLOURS.items()}
+    b, g = lines.iloc[-1]
+    title = (f"If nothing changes, the debt reaches {{blue:{b:.0f}% of GDP}} by {last}.\n"
+             f"With {{red:Greek rates of {sc.GREEK_YEAR}}}, {g:.0f}%")
+    fig, _ = style.line_chart(lines, {**colours, "blue": style.BLUE_MID, "red": style.RED}, title, "Belgian public debt, % of GDP",
+                              f"{RATES} Old loans are replaced over {sc.YEARS_TO_REFINANCE} years.", SOURCE, y_step=50, y_range=(0, 250),
+                              breaks=[ld.LAST_DATA_YEAR + 1], break_labels={ld.LAST_DATA_YEAR + 1: "Scenarios"}, x_range=(2000, last))
     style.save(fig, OUT, "debt_if_nothing_changes")
 
 

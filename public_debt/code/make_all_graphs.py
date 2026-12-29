@@ -13,6 +13,7 @@ import graph_1_debt_per_person
 import graph_2_debt_and_interest
 import graph_3_why_the_debt_changed
 import graph_4_what_it_would_take
+import variants
 
 GRAPHS = [
     graph_1_debt_per_person,
@@ -20,6 +21,7 @@ GRAPHS = [
     graph_3_why_the_debt_changed,
     graph_4_what_it_would_take,
     extra_regions_neighbours_holders,
+    variants,
 ]
 
 if __name__ == "__main__":

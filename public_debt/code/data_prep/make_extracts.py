@@ -53,7 +53,8 @@ def main(downloads):
     write("BE_nbb_population_regions.csv", [rows[0]] + [r for r in rows[1:] if r[n].split(":")[0] in ("000", "100", "200", "300")])
 
     others = spending / "government debt (other countries)"
-    for source, name in {"ALL_gov_10dd_edpt1_debt.csv": "ALL_gov_10dd_edpt1.csv", "ALL_irt_lt_mcby_a.csv": "ALL_irt_lt_mcby_a.csv"}.items():
+    for source, name in {"ALL_gov_10dd_edpt1_debt.csv": "ALL_gov_10dd_edpt1.csv", "ALL_irt_lt_mcby_a.csv": "ALL_irt_lt_mcby_a.csv",
+                         "ALL_gov_10a_main_interest.csv": "ALL_gov_10a_main_interest.csv", "EL_nama_10_gdp.csv": "EL_nama_10_gdp.csv"}.items():
         shutil.copy(others / source, DATA / name)
     shutil.copy(next((downloads / "macro (Planning Bureau forecasts)").glob("*.xlsx")), DATA / "DATA_FOR_MLT_NL.xlsx")
 

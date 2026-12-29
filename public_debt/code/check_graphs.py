@@ -36,6 +36,12 @@ def main():
     check("debt 2036 with official rates, against rekening.spiri.be", sc.path(last=2036)[2036], 137.3, 0.1)
     check("effort to keep the debt stable to 2036, against rekening.spiri.be", sc.effort_needed(start, 2036), 2.74, 0.01)
     check("effort for 10 points less by 2036, against rekening.spiri.be", sc.effort_needed(start - 10, 2036), 3.73, 0.01)
+    check("variants: rate Greece paid, highest of 2010-2012", ld.greek_rate_paid().loc[2010:2012].max(), 4.74, 0.01)
+    check("variants: interest per person 2025, euros", ld.interest_per_person()[2025], 1219, 1)
+    late = sc.effort_needed(60, 2050, sc.BELGIAN_RATE, 2037)
+    check("variants: starting in 2037 still reaches the target", sc.path(sc.BELGIAN_RATE, late, 2050, 2037)[2050], 60, 0.01)
+    effort = sc.effort_for_deficit(3, 2030, sc.BELGIAN_RATE)
+    check("variants: the effort brings the deficit to 3%", sc.deficit(2030, sc.BELGIAN_RATE, effort), 3, 0.01)
     for goal, (target, by) in g4.goals().items():
         for name, rate in g4.rates().items():
             check(f"target reached: {goal.split(chr(10))[0]}, {name}", sc.path(rate, sc.effort_needed(target, by, rate), by)[by], target, 0.01)

@@ -93,12 +93,14 @@ def debt_by_level():
 
 
 def regional_debt_per_resident():
-    """Each region's own debt, euros per resident (not adjusted for prices), 1998-2024."""
+    """Each region's own debt per resident, in euros of 2025, 1998-2024."""
     debt = _sdmx("BE_nbb_debt_communities_regions.csv", "ENTITY", ITEM="CGD") * 1e6
     people = _sdmx("BE_nbb_population_regions.csv", "NUTS")
-    return pd.DataFrame({"Brussels": debt["BCR"] / people["100"], "Wallonia": debt["WLR"] / people["300"],
+    price = ameco("3.1.0.0.PCPH")
+    t = pd.DataFrame({"Brussels": debt["BCR"] / people["100"], "Wallonia": debt["WLR"] / people["300"],
                          "Flanders": debt["FLC"] / people["200"],
-                         "French Community": debt["FRC"] / (people["100"] + people["300"])}).dropna()
+                         "French Community": debt["FRC"] / (people["100"] + people["300"])})
+    return t.mul(price[PRICES_OF] / price, axis=0).dropna()
 
 
 def debt_holders():
@@ -113,6 +115,21 @@ def other_countries_debt():
 
 def ten_year_rates():
     return _sdmx("ALL_irt_lt_mcby_a.csv", "geo")
+
+
+def interest_per_person():
+    """Interest paid by all governments, euros of 2025 per person."""
+    euros = debt_and_interest()["Interest"] / 100 * ameco("1.0.0.0.UVGD") * 1e6
+    price = ameco("3.1.0.0.PCPH")
+    return (euros * price[PRICES_OF] / price / ameco("1.0.0.0.NPTD")).dropna()
+
+
+def greek_rate_paid():
+    """Average rate Greece paid on its whole debt, %: interest divided by the debt a year earlier."""
+    interest = _sdmx("ALL_gov_10a_main_interest.csv", "geo")["EL"]
+    gdp = _sdmx("EL_nama_10_gdp.csv", "geo")["EL"]
+    debt = other_countries_debt()["EL"] * gdp
+    return (100 * interest * gdp / debt.shift(1)).dropna()
 
 
 def official_forecast():
