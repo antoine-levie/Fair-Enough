@@ -12,7 +12,7 @@ import zipfile
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[2] / "data"
-AMECO_CODES = ("UDGGL", "UVGD", "UVGDH", "UYIG", "UBLGI", "URTG", "NPTD", "NETD", "PCPH")
+AMECO_CODES = ("UDGGL", "UVGD", "UVGDH", "UYIG", "UBLGI", "URTG", "NPTD", "NETD", "PCPH", "UBLG", "UIGG0")
 
 
 def write(name, rows):
@@ -51,6 +51,11 @@ def main(downloads):
     rows = list(csv.reader(open(nbb / "BE_nbb_DF_REGPOP.csv", encoding="utf-8")))
     n = rows[0].index("NUTS")
     write("BE_nbb_population_regions.csv", [rows[0]] + [r for r in rows[1:] if r[n].split(":")[0] in ("000", "100", "200", "300")])
+
+    rows = list(csv.reader(open(next(downloads.rglob("BE_gov_10a_exp.csv")), encoding="utf-8")))
+    f, keep = rows[0].index("cofog99"), {"unit": "MIO_EUR", "sector": "S13", "na_item": "TE", "geo": "BE"}
+    write("BE_gov_10a_exp.csv", [rows[0]] + [r for r in rows[1:] if r[f] in ("TOTAL", "GF02", "GF03", "GF09")
+                                             and all(r[rows[0].index(c)] == v for c, v in keep.items())])
 
     others = spending / "government debt (other countries)"
     for source, name in {"ALL_gov_10dd_edpt1_debt.csv": "ALL_gov_10dd_edpt1.csv", "ALL_irt_lt_mcby_a.csv": "ALL_irt_lt_mcby_a.csv",

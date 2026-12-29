@@ -14,7 +14,7 @@ pip install -r requirements.txt
 python3 public_debt/code/make_all_graphs.py
 ```
 
-That makes every chart in `public_debt/output/` (PNG, PDF, and a CSV with the numbers), then runs 29 checks.
+That makes every chart in `public_debt/output/` (PNG, PDF, and a CSV with the numbers), then runs 33 checks.
 
 **To change a chart**, open its file in `code/`: the settings (years, generations, periods, targets, rates) are at
 the top. The titles take their numbers from the data. Each chart can also be made on its own.
@@ -88,7 +88,7 @@ Code: [`code/extra_regions_neighbours_holders.py`](code/extra_regions_neighbours
 
 ### Variants
 
-Other ways to show the same story (per person in work, the price of waiting, both EU norms and more), each with a short explanation:
+Other ways to show the same story (per person in work, the price of waiting, interest by generation and more), each with a short explanation:
 [`output/variants/`](output/variants).
 
 ## Thanks to De Publieke Rekening

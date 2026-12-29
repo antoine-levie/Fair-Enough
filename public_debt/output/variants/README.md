@@ -56,3 +56,26 @@ To redraw them, from the repository's top folder: `python3 public_debt/code/vari
 - **What it shows:** most of the debt is federal, but the regions' and communities' share is growing.
 - **How it is calculated:** debt of each level of government ÷ GDP. What governments owe each other is still included, so the lines add up to more than the total.
 - **Source:** National Bank of Belgium.
+
+## Interest while you were young
+![Interest while you were young](interest_while_young.png)
+
+- **What it shows:** how heavy the interest bill was during each generation's first twenty years as adults.
+- **How it is calculated:** interest per person (see above), added up over the years someone was 20 to 39, by year of birth. In euros of 2025.
+- **Good to know:** it is an average over everyone, children included, not what each generation paid in taxes. The last generation shown was born in 1986, because it turned 39 in 2025.
+- **Source:** European Commission (AMECO, November 2026; spring 2014 for interest before 1995).
+
+## A tree or a chair
+![A tree or a chair](tree_or_chair.png)
+
+- **What it shows:** whether the government borrows more than it invests. Investment leaves something for the next generation; borrowing beyond that mostly doesn't.
+- **How it is calculated:** the deficit of all governments, and their investment (gross fixed capital formation), both ÷ GDP.
+- **Good to know:** subsidies for other people's investments are not counted as investment here.
+- **Source:** European Commission (AMECO).
+
+## Interest and other spending
+![Interest and other spending](interest_and_other_spending.png)
+
+- **What it shows:** how much room interest takes in the budget, next to things we know.
+- **How it is calculated:** each amount ÷ all government spending. Police and justice is the whole group "public order and safety" (COFOG 03), as in the pension charts.
+- **Sources:** Eurostat `gov_10a_exp` for the spending, European Commission (AMECO) for the interest.

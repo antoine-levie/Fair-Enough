@@ -124,6 +124,27 @@ def interest_per_person():
     return (euros * price[PRICES_OF] / price / ameco("1.0.0.0.NPTD")).dropna()
 
 
+def interest_while_young(first_age=20, last_age=39):
+    """Interest per person (euros of 2025) added up over the years each generation was 20 to 39. Index: year of birth."""
+    interest = interest_per_person().loc[:LAST_DATA_YEAR]
+    born = range(interest.index[0] - first_age, LAST_DATA_YEAR - last_age + 1)
+    return pd.Series({b: interest.loc[b + first_age:b + last_age].sum() for b in born})
+
+
+def deficit_and_investment():
+    """What all governments borrow and what they invest in a year, % of GDP, 1995-2025. Below zero: a surplus."""
+    return pd.DataFrame({"Deficit": -ameco("1.0.319.0.UBLG"), "Investment": ameco("1.0.319.0.UIGG0")}).loc[1995:LAST_DATA_YEAR]
+
+
+def interest_and_other_spending():
+    """Interest, education, police and defence, % of all government spending, 1995-2024."""
+    spending = _sdmx("BE_gov_10a_exp.csv", "cofog99")                       # million euros
+    interest = debt_and_interest()["Interest"] / 100 * ameco("1.0.0.0.UVGD") * 1000
+    t = pd.DataFrame({"Interest": interest, "Education": spending["GF09"], "Police and justice": spending["GF03"],
+                      "Defence": spending["GF02"]})
+    return (100 * t.div(spending["TOTAL"], axis=0)).dropna()
+
+
 def greek_rate_paid():
     """Average rate Greece paid on its whole debt, %: interest divided by the debt a year earlier."""
     interest = _sdmx("ALL_gov_10a_main_interest.csv", "geo")["EL"]

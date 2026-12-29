@@ -110,10 +110,55 @@ def federal_and_regions():
     style.save(fig, OUT, "federal_and_regions")
 
 
+def interest_while_young():
+    t = ld.interest_while_young()
+    style.save_table(t.to_frame("Interest per person at ages 20 to 39, euros of 2025"), OUT, "interest_while_young")
+    top_year, last = t.idxmax(), t.index[-1]
+    title = (f"Between ages 20 and 39, someone born in {top_year} lived through {{red:{g1.thousands(t[top_year])}}}\n"
+             f"of interest per person. For someone born in {last}, it was {{red:{g1.thousands(t[last])}}}")
+    fig = style.new_figure(8, 6.6)
+    top = style.header(fig, title, "Interest on the public debt per person, added up over ages 20 to 39, by year of birth. Euros of 2025", {"red": RED})
+    bottom = style.footer(fig, "Interest of each year divided by the whole population: an average, not what each generation paid in taxes.",
+                          "Source: European Commission (AMECO, November 2026; spring 2014 for interest before 1995); own calculations")
+    ax = style.plot_area(fig, top - 0.015, bottom + 0.065, left=0.1, right=0.95)
+    style.style_axes(ax, (t.index[0], last), (0, 80000), 20000, x_step=5, y_format="{:,.0f}")
+    ax.plot(t.index, t, color=RED, lw=2.6, zorder=3)
+    for born, dx, dy, side in ((1950, 10, -6, "left"), (top_year, 0, 12, "center"), (1973, 10, 4, "left"), (last, 0, -22, "right")):
+        ax.plot(born, t[born], "o", color=style.RED_DARK, ms=8, zorder=4, clip_on=False)
+        ax.annotate(f"Born {born}: {g1.thousands(t[born])}", (born, t[born]), (dx, dy), textcoords="offset points", ha=side,
+                    fontsize=11, fontweight="bold", color=style.RED_DARK)
+    style.save(fig, OUT, "interest_while_young")
+
+
+def tree_or_chair():
+    t = ld.deficit_and_investment()
+    style.save_table(t, OUT, "tree_or_chair")
+    since = t.index[t.Deficit <= t.Investment][-1] + 1
+    title = (f"In {NOW}, Belgium {{Deficit:borrowed {t.Deficit[NOW]:.1f}% of GDP}} and {{Investment:invested {t.Investment[NOW]:.1f}%}}.\n"
+             f"Since {since}, it has borrowed more than it invests every year")
+    fig, _ = style.line_chart(t, {"Deficit": RED, "Investment": BLUE}, title, "Government deficit and public investment, % of GDP",
+                              "Deficit below zero: the government had a surplus. Investment: roads, railways, schools and the like, before wear and tear.",
+                              "Source: European Commission (AMECO, November 2026)", y_step=2, y_range=(-2, 10))
+    style.save(fig, OUT, "tree_or_chair")
+
+
+def interest_and_other_spending():
+    t = ld.interest_and_other_spending()
+    style.save_table(t, OUT, "interest_and_other_spending")
+    a, b = t.index[0], t.index[-1]
+    title = (f"In {a}, {{Interest:interest}} took {t.Interest[a]:.0f}% of government spending, {{Education:education}} {t.Education[a]:.0f}%.\n"
+             f"In {b} it took {t.Interest[b]:.0f}%: less than education, but still more than police or defence")
+    t = t.rename(columns={"Police and justice": "Police and\njustice"})
+    fig, _ = style.line_chart(t, {"Interest": RED, "Education": BLUE, "Police and\njustice": style.BLUE_LIGHT, "Defence": style.GREY}, title,
+                              "% of all government spending", "Police and justice: public order and safety, with courts, prisons and the fire service.",
+                              "Source: Eurostat, European Commission (AMECO); own calculations", y_step=5, y_range=(0, 20))
+    style.save(fig, OUT, "interest_and_other_spending")
+
+
 def main():
     print("Variants")
     for variant in (debt_per_person_in_work, debt_share_of_gdp, interest_per_person, price_of_waiting, three_interest_rates,
-                    both_eu_norms, federal_and_regions):
+                    both_eu_norms, federal_and_regions, interest_while_young, tree_or_chair, interest_and_other_spending):
         variant()
 
 
