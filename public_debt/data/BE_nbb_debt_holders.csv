@@ -1,0 +1,714 @@
+DATAFLOW,FREQ,BREAKDOWN,TIME_PERIOD,OBS_VALUE,OBS_STATUS,CONF_STATUS,UNIT_MULT,DECIMALS
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,1995,19960,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,1996,19573,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,1997,19226,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,1998,21656.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,1999,20137.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2000,19937.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2001,20142.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2002,19807.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2003,18670.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2004,19311.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2005,19375.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2006,18352.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2007,17746.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2008,18848.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2009,19617.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2010,19189.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2011,25379.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2012,23065.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2013,22860.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2014,21566,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2015,21894.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2016,19571.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2017,18297.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2018,18144.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2019,17424.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2020,16155.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2021,17374.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2022,18470.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2023,42284.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2024,20921.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S1U: Other residents,2025,20954.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,1995,1816,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,1996,1796,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,1997,2514,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,1998,1748.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,1999,1129.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2000,1438.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2001,1438.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2002,1438.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2003,907.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2004,652.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2005,219.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2006,219.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2007,104.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2008,104.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2009,86.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2010,225,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2011,225,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2012,515,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2013,771,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2014,1071,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2015,4050.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2016,3018.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2017,3332.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2018,3712.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2019,3612,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2020,3694.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2021,3626.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2022,3630.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2023,3364.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2024,3948,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY5: of which debt at variable interest rate,2025,4416.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,1995,211032,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,1996,215048,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,1997,213717,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,1998,206657.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,1999,193889.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2000,173341.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2001,164093.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2002,152388.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2003,145145.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2004,143936.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2005,144218.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2006,142839.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2007,128374.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2008,136613.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2009,153875.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2010,167380.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2011,208677.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2012,217574.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2013,210705.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2014,197291.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2015,204341.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2016,209611.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2017,219176.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2018,216117.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2019,207105.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2020,233022.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2021,253331.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2022,264161.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2023,281024.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2024,253281.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W2: Residents,2025,253880.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,1995,249869,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,1996,258665,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,1997,259572,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,1998,260610.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,1999,269959,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2000,273209.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2001,279862.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2002,283022.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2003,282651.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2004,286033.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2005,293533.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2006,296100.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2007,299661.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2008,323293.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2009,346754.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2010,364234.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2011,389535.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2012,404898.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2013,414040.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2014,431870.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2015,439196.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2016,453211.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2017,455131.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2018,460276.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2019,468404.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2020,516493.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2021,550321.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2022,580379.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2023,617214.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2024,644027.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XDC: National currency,2025,692831.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,1995,12219,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,1996,7598,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,1997,7902,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,1998,8138,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2009,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2010,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2011,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2013,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2014,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2015,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2016,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2017,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2018,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2019,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2020,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2021,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2022,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2023,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2024,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XPC: Foreign currency of countries participating in the euro area,2025,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,1995,65741,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,1996,61815,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,1997,64905,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,1998,70939.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,1999,85740.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2000,108025.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2001,122650.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2002,136100.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2003,141233,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2004,144605.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2005,151066.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2006,154750.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2007,172224.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2008,191108.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2009,193442.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2010,196972,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2011,180858.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2012,187323.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2013,203924.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2014,234579.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2015,234854.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2016,243600.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2017,235955,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2018,244159.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2019,261298.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2020,283471.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2021,296989.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2022,316217.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2023,336190.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2024,390746.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,W1: Non-residents,2025,438951.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,1995,226245,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,1996,229504,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,1997,232951,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,1998,237503.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,1999,244534.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2000,251432.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2001,256476,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2002,260552.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2003,261660.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2004,259478.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2005,265994.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2006,266331.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2007,267117.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2008,272282.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2009,297880.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2010,312509.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2011,338336.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2012,362381,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2013,379489.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2014,392225.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2015,403049.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2016,415102.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2017,418263.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2018,424638.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2019,432399.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2020,474609.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2021,509186.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2022,531191.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2023,563418.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2024,590351.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDL: Long-term debt,2025,631539.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,1995,14685,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,1996,10600,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,1997,11148,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,1998,8848.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,1999,9670.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2000,8157.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2001,6881.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2002,5466.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2003,3727,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2004,2508.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2005,1751.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2006,1489.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2007,937.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2008,4428.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2009,563.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2010,118.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2011,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2013,589.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2014,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2015,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2016,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2017,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2018,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2019,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2020,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2021,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2022,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2023,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2024,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,XNC: Foreign currency of countries not participating in the euro area,2025,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,1995,2217,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,1996,2318,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,1997,2418,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,1998,2487.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,1999,2997.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2000,3095.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2001,3047.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2002,2864.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2003,2863.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2004,2853.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2005,3219.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2006,3459.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2007,4584.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2008,4891.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2009,5163.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2010,6318.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2011,7437.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2012,8364.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2013,8319.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2014,7058.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2015,19161,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2016,37251.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2017,55468.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2018,59847.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2019,59922.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2020,85965.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2021,111777.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2022,123833.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2023,120218.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2024,111749.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S121: Central bank,2025,103614.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,1995,93084,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,1996,104976,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,1997,102152,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,1998,103215.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,1999,112264.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2000,105370.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2001,106696,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2002,109160.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2003,114370.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2004,105886.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2005,114344.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2006,104673.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2007,97427.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2008,114366.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2009,127498.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2010,130392.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2011,134249.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2012,144026.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2013,142201.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2014,136433.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2015,132635.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2016,115231.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2017,116024.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2018,110995.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2019,119379.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2020,124950.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2021,126424.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2022,131035.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2023,142837.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2024,149787.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY15: Over 1 year and up to 5 years,2025,152123.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,1995,211153,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,1996,215192,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,1997,215511,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,1998,216655.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,1999,220545,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2000,225357.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2001,238200.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2002,240213.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2003,237454.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2004,237263.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2005,243905.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2006,242819.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2007,235083.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2008,250072.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2009,266556.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2010,279344.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2011,301447.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2012,326354.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2013,346245.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2014,355065.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2015,368373.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2016,374920.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2017,382387,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2018,391445.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2019,406502,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2020,453848.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2021,472861.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2022,502630.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2023,527371.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2024,561712.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY1: Over 1 year,2025,597240.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),1995,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),1996,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),1997,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2009,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2010,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2011,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2013,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2014,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2015,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2016,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2017,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2018,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2019,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2020,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2021,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2022,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2023,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2024,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,F3C: p.m. Zero-coupon debt (redemption value),2025,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,1995,33912,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,1996,32448,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,1997,34571,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,1998,50105.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,1999,63452.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2000,63230.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2001,66042.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2002,69390.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2003,69922,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2004,78080.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2005,75428.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2006,78303.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2007,79840.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2008,83789.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2009,96799.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2010,92649,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2011,83274,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2012,94295.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2013,103700.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2014,102778.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2015,103203.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2016,106382.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2017,108970.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2018,112552.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2019,115200.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2020,136106.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2021,134535.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2022,134579.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2023,147235.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2024,167718.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,I7: Euro area,2025,190521.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,1995,118069,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,1996,110216,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,1997,113359,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,1998,113440.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,1999,108280.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2000,119987.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2001,131504.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2002,131052.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2003,123083.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2004,131377.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2005,129560.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2006,138146,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2007,137655.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2008,135706,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2009,139057.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2010,148951.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2011,167197.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2012,182327.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2013,204043.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2014,218632,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2015,235738.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2016,259689.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2017,266362.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2018,280450.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2019,287122.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2020,328898.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2021,346437.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2022,371595,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2023,384533.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2024,411924.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TY5: Over 5 years,2025,445117.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,1995,30667,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,1996,32361,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,1997,34137,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,1998,27987.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,1999,30541.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2000,28402.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2001,27693.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2002,26023,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2003,24984.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2004,26122.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2005,27510.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2006,28819.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2007,28857.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2008,32835.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2009,43800.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2010,49635.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2011,70343.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2012,77633.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2013,76034.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2014,77626.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2015,75230.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2016,70726,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2017,69488.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2018,66605.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2019,65769.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2020,66377.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2021,62343.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2022,56238.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2023,52936.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2024,49940.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S12P: Other financial institutions,2025,49572.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,1995,50528,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,1996,47359,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,1997,45670,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,1998,40094,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,1999,35095.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2000,29934.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2001,30268.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2002,27936.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2003,24718.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2004,29063.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2005,29290.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2006,31258.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2007,33481.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2008,55439.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2009,49437.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2010,51842.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2011,51199.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2012,42517.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2013,35140.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2014,39645.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2015,36147.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2016,38109.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2017,36868.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2018,35638.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2019,36005.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2020,41884.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2021,41134.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2022,49188.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2023,53796.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2024,53676.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDS: Short-term debt,2025,61292.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,1995,4358,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,1996,4229,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,1997,4533,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,1998,1113.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,1999,3731.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2000,3661.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2001,1596.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2002,3074.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2003,3117.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2004,2643.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2005,1563.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2006,1334,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2007,3669.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2008,3569.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2009,3345,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2010,381.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2011,3431.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2012,4514.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2013,6834.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2014,5958,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2015,3828,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2016,3737,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2017,1490.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2018,1965.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2019,2260.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2020,1843.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2021,1394,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2022,1327,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2023,1023,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2024,1305.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDA_TY15: of which debt at variable interest rate,2025,1795.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,1995,31828,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,1996,29366,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,1997,30334,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,1998,20834.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,1999,22288.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2000,44795,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2001,56607.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2002,66710.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2003,71310.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2004,66524.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2005,75638.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2006,76447.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2007,92384.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2008,107319.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2009,96642.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2010,104323,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2011,97584.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2012,93027.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2013,100224,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2014,131800.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2015,131651.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2016,137217.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2017,126984.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2018,131607.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2019,146098.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2020,147364.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2021,162454.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2022,181638.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2023,188955.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2024,223027.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,J7: Non-euro area,2025,248429.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,1995,7455,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,1996,6174,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,1997,8751,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,1998,7046.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,1999,4935.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2000,5193.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2001,5100,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2002,5035.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2003,4584.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2004,3779.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2005,4057.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2006,1704.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2007,4515.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2008,3774.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2009,3886.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2010,3606.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2011,3771.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2012,5029.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2013,7835.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2014,7729,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2015,11130.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2016,7617.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2017,7563.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2018,5902.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2019,6316.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2020,6035,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2021,5575,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2022,5427.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2023,5136.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2024,5333.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GDAL: of which debt at variable interest rate,2025,6377.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,1995,4.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,1996,4.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,1997,4.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,1998,4.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,1999,5.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2000,5.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2001,5.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2002,5.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2003,5.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2004,6.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2005,6.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2006,6.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2007,6.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2008,5.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2009,5.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2010,5.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2011,6.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2012,6.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2013,7.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2014,7.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2015,8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2016,8.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2017,9.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2018,9.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2019,10.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2020,10.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2021,10.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2022,10.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2023,11,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2024,11.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,GD_YR: p.m. Average maturity of debt in years,2025,10.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,1995,276773,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,1996,276863,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,1997,278622,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,1998,277597.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,1999,279629.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2000,281366.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2001,286744.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2002,288489.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2003,286378.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2004,288541.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2005,295285,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2006,297590.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2007,300599.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2008,327722.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2009,347317.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2010,364352.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2011,389535.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2012,404898.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2013,414629.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2014,431870.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2015,439196.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2016,453211.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2017,455131.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2018,460276.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2019,468404.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2020,516493.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2021,550321.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2022,580379.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2023,617214.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2024,644027.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,CGD: Consolidated gross debt,2025,692831.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,1995,158189,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,1996,160798,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,1997,157935,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,1998,154526.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,1999,140213.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2000,121905.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2001,113210.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2002,103693.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2003,98627.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2004,95649.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2005,94112.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2006,92208.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2007,77186.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2008,80038.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2009,85293.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2010,92236.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2011,105518.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2012,108510.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2013,103490.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2014,91040,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2015,88056.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2016,82062.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2017,75922.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2018,71519.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2019,63990.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2020,64524.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2021,61836.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2022,65619.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2023,65584.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2024,70669.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,S122: Other monetary financial institutions,2025,79739.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,1995,65621,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,1996,61671,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,1997,63110,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,1998,60941.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,1999,59084.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2000,56009.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2001,48543.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2002,48275.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2003,48924.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2004,51278.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2005,51379.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2006,54770.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2007,65516,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2008,77649.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2009,80761.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2010,85008.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2011,88088.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2012,78544.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2013,68384.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2014,76805.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2015,70823.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2016,78291.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2017,72744.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2018,68831,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2019,61902.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2020,62645.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2021,77459.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2022,77748.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2023,89843.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2024,82315.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDHCM(1.0),A: Annual,TS: Up to 1 year,2025,95591.5,A: Normal,F: Free (free for publication),,0: Zero

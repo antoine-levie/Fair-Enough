@@ -1,0 +1,869 @@
+DATAFLOW,FREQ,ITEM,ENTITY,TIME_PERIOD,OBS_VALUE,OBS_STATUS,CONF_STATUS,UNIT_MULT,DECIMALS
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,1998,4529.23,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,1999,4639.28,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2000,3439.73,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2001,4265.62,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2002,3379.21,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2003,766.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2004,407.15,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2005,639.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2006,811.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2007,1378.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2008,783.77,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2009,799.56,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2010,680.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2011,685.56,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2012,947.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2013,1046.78,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2014,1719.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2015,2848.38,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2016,2642.43,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2017,3208.88,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2018,3465.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2019,3144.54,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2020,3239.98,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2021,2999.33,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2022,3476.98,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2023,4431.52,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2024,8264.08,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,TOT: Total,2025,11328.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,1998,186.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,1999,184.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2000,184.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2001,184.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2002,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2003,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2004,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2005,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2006,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2007,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2008,-59.57,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2009,33.27,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2010,117.06,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2011,144.04,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2012,191.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2013,198.38,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2014,197.33,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2015,196.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2016,194.42,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2017,193.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2018,192.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2019,190.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2020,189.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2021,188.37,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2022,186.99,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2023,185.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2024,184.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFR: Commission of the French-speaking Community,2025,182.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,1998,2967.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,1999,3129.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2000,3353.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2001,3428.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2002,3564.23,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2003,3685.17,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2004,3696.01,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2005,3633.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2006,3648.64,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2007,3719.37,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2008,3797.04,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2009,4465.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2010,5199.51,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2011,5519.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2012,5663.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2013,5955.53,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2014,5990.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2015,6435.29,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2016,7102.57,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2017,7133.85,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2018,7394.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2019,7973.89,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2020,9875.05,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2021,10732.79,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2022,11499.43,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2023,12212.37,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2024,13855.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FRC: French Community,2025,15392.15,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2009,20,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2010,20,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2011,20,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2013,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2014,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2015,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2016,28.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2017,54.38,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2018,31.08,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2019,11.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2020,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2021,32.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2022,47.45,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2023,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2024,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CJC: Joint Community Commission,2025,,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2009,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2010,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2011,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2013,7.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2014,51.26,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2015,60.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2016,49.39,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2017,88.03,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2018,90.28,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2019,86.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2020,126.52,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2021,166.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2022,179.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2023,198.83,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2024,206.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2025,249.77,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,1998,2090.06,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,1999,2278.94,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2000,1203.28,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2001,1161.53,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2002,1117.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2003,7.25,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2004,7.29,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2005,7.35,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2006,7.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2007,8.43,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2008,8.86,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2009,21.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2010,29.07,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2011,44.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2012,100.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2013,49.09,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2014,145.36,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2015,141.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2016,146.93,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2017,146.77,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2018,135.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2019,70.96,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2020,76.34,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2021,59.84,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2022,258.13,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2023,343.26,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2024,479.74,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,WLR: Walloon Region,2025,735.96,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,1998,12044.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,1999,11283.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2000,10592.53,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2001,8950.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2002,9505.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2003,9498.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2004,9271.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2005,7772.75,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2006,7350.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2007,6743.44,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2008,8003.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2009,14619.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2010,16349.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2011,17111.64,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2012,17800.86,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2013,17288.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2014,18834.74,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2015,18126.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2016,18702.54,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2017,18041.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2018,18253,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2019,18576.51,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2020,25235.34,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2021,28874.12,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2022,32317.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2023,35375.26,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2024,41774.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,FLC: Flemish Community,2025,50502.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,1998,30316.84,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,1999,29580.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2000,28969.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2001,28996.74,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2002,29770.25,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2003,27140.73,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2004,26723.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2005,25278.89,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2006,25416.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2007,26035.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2008,28248.03,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2009,37811.36,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2010,41514.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2011,44512.57,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2012,46942.95,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2013,47291.93,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2014,50866.68,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2015,52351.89,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2016,59677.98,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2017,59155.78,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2018,60515.12,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2019,63078.56,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2020,78043.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2021,86464.11,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2022,95766.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2023,103757.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2024,116086.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,TOT: Total,2025,131001.98,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,1998,2967.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,1999,3129.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2000,3353.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2001,3428.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2002,3564.23,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2003,3689.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2004,3719.23,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2005,3704.53,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2006,3721.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2007,3795.35,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2008,3876.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2009,4546.72,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2010,5281.28,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2011,5602.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2012,5747.84,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2013,6040.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2014,6223.93,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2015,6655.95,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2016,7333.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2017,7598.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2018,8105.88,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2019,8481.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2020,9921.57,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2021,10792.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2022,11568.57,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2023,12626.33,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2024,14257.35,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FRC: French Community,2025,15879.43,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,1998,186.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,1999,184.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2000,184.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2001,184.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2002,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2003,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2004,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2005,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2006,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2007,180.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2008,201.43,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2009,200.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2010,199.88,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2011,199.04,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2012,198.15,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2013,198.38,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2014,197.33,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2015,196.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2016,194.42,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2017,193.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2018,192.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2019,190.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2020,189.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2021,188.37,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2022,186.99,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2023,185.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2024,184.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CFR: Commission of the French-speaking Community,2025,182.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2003,4.42,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2004,23.22,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2005,71.05,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2006,73.07,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2007,75.98,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2008,79.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2009,81.01,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2010,81.77,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2011,82.98,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2012,84.43,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2013,85.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2014,233.62,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2015,220.66,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2016,230.83,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2017,464.75,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2018,711.29,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2019,507.57,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2020,46.52,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2021,59.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2022,69.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2023,413.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2024,401.89,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FRC: French Community,2025,487.28,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,1998,49.45,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,1999,48.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2000,45.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2001,48.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2002,53.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2003,62.66,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2004,59.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2005,61.49,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2006,52.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2007,102.29,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2008,95.84,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2009,99.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2010,109.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2011,386.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2012,375.75,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2013,366.68,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2014,460.76,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2015,476.01,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2016,6426.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2017,6081.03,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2018,5871.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2019,5181.06,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2020,4873.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2021,4397.85,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2022,4298.94,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2023,3949.08,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2024,3532.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,IU: Interregional units,2025,3315.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2009,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2010,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2011,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2013,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2014,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2015,12.36,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2016,11.95,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2017,11.54,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2018,11.12,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2019,10.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2020,10.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2021,9.89,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2022,9.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2023,9.06,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2024,8.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,CJC: Joint Community Commission,2025,8.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,1998,2739.56,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,1999,2787.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2000,2783.49,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2001,2774.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2002,2792.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2003,2526.61,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2004,2370.26,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2005,2275.49,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2006,2406.21,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2007,2398.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2008,2803.89,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2009,3419.78,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2010,3787.06,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2011,4220.77,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2012,4842.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2013,4867.26,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2014,4946.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2015,4780.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2016,4661.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2017,4909.91,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2018,5491.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2019,6408.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2020,8857.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2021,9544.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2022,11457.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2023,13347.13,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2024,15582.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,BCR: Brussels-Capital Region,2025,17667.91,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,1998,26.45,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,1999,31.36,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2000,35.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2001,32.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2002,30.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2003,35.74,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2004,46.51,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2005,45.39,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2006,45.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2007,43.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2008,43.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2009,39.08,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2010,62.49,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2011,63.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2012,66.64,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2013,103.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2014,195.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2015,313.51,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2016,354.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2017,403.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2018,418.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2019,475.22,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2020,543.84,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2021,616.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2022,760.23,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2023,908.53,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2024,1180.05,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,GEC: German Community,2025,1257.04,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2009,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2010,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2011,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2013,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2014,1.09,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2015,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2016,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2017,02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2018,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2019,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2020,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2021,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2022,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2023,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2024,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,IU: Interregional units,2025,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2009,-20,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2010,-20,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2011,-20,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2013,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2014,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2015,12.36,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2016,-16.87,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2017,-42.84,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2018,-19.95,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2019,-1.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2020,10.3,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2021,-22.91,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2022,-37.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2023,9.06,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2024,8.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CJC: Joint Community Commission,2025,8.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,1998,546.21,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,1999,495.78,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2000,459.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2001,453.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2002,459.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2003,163.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2004,186.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2005,205.88,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2006,221.45,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2007,239.62,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2008,256.22,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2009,252.06,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2010,236.09,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2011,249.34,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2012,514.95,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2013,589.09,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2014,699.68,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2015,859.58,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2016,832.23,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2017,764.13,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2018,812.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2019,876.27,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2020,1377.22,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2021,1160.79,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2022,1151.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2023,1177.85,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2024,1448.44,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,BCR: Brussels-Capital Region,2025,1302.54,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,1998,25997.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,1999,24941.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2000,25529.68,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2001,24731.11,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2002,26391.04,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2003,26378.35,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2004,26346.26,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2005,24725.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2006,24687.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2007,24745.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2008,27568.63,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2009,37221.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2010,40989.62,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2011,43983.72,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2012,46176.13,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2013,46436.79,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2014,49403.05,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2015,49787.29,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2016,57839.37,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2017,57202.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2018,58370.19,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2019,61032.85,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2020,75978.72,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2021,84666.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2022,93627.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2023,101024.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2024,112942.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,TOT: Total,2025,127894.87,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,1998,49.45,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,1999,48.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2000,45.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2001,48.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2002,53.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2003,62.66,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2004,59.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2005,61.49,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2006,52.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2007,102.29,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2008,95.84,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2009,99.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2010,109.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2011,386.41,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2012,375.75,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2013,366.68,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2014,461.85,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2015,476.01,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2016,6426.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2017,6081.05,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2018,5871.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2019,5181.06,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2020,4873.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2021,4397.85,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2022,4298.94,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2023,3949.08,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2024,3532.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,IU: Interregional units,2025,3315.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2008,261,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2009,167.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2010,82.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2011,55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2012,6.35,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2013,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2014,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2015,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2016,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2017,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2018,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2019,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2020,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2021,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2022,0.0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2023,0.0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2024,0.0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFR: Commission of the French-speaking Community,2025,,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,1998,26.45,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,1999,31.36,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2000,35.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2001,32.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2002,30.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2003,35.74,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2004,46.51,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2005,45.39,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2006,45.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2007,43.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2008,43.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2009,39.08,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2010,62.49,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2011,63.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2012,66.64,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2013,103.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2014,195.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2015,313.51,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2016,354.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2017,403.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2018,418.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2019,475.22,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2020,559.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2021,632.9,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2022,786.83,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2023,946.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2024,1224.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,GEC: German Community,2025,1310.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2009,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2010,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2011,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2013,110.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2014,97.79,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2015,123.29,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2016,128.57,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2017,123.17,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2018,143.54,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2019,121.17,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2020,128.99,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2021,118.19,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2022,118.98,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2023,145.39,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2024,186.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,CFL: Commission of the Flemish-speaking Community,2025,200.05,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,1998,10620.01,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,1999,10251.87,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2000,10198.51,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2001,10926.44,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2002,11841.58,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2003,10559.94,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2004,10915.61,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2005,10970,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2006,11233.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2007,11805.53,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2008,13149.73,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2009,14839.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2010,15649.36,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2011,16851.57,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2012,17850.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2013,18397.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2014,19670.17,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2015,20510.17,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2016,21472.8,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2017,21429.12,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2018,21769.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2019,23209.07,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2020,27849.02,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2021,31506.52,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2022,34493.98,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2023,36504.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2024,38733.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,WLR: Walloon Region,2025,41557.93,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,1998,2193.36,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,1999,2291.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2000,2323.78,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2001,2321.17,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2002,2332.33,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2003,2362.68,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2004,2183.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2005,2069.61,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2006,2184.76,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2007,2159.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2008,2547.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2009,3167.72,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2010,3550.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2011,3971.42,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2012,4327.19,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2013,4278.17,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2014,4246.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2015,3920.83,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2016,3829.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2017,4145.78,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2018,4679.33,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2019,5532.54,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2020,7480.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2021,8383.91,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2022,10306.15,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2023,12169.28,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2024,14134.38,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,BCR: Brussels-Capital Region,2025,16365.37,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),1998,-209.57,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2003,-4.42,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2004,-29.94,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2005,-86.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2006,-82.43,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2007,-88.26,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2008,-104.38,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2009,-209.7,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2010,-155.87,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2011,-156.71,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2012,-180.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2013,-191.63,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2014,-255.78,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2015,-283.79,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2016,-803.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2017,-1256.01,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2018,-1320.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2019,-1098.83,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2020,-1175.03,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2021,-1201.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2022,-1338.35,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2023,-1697.74,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2024,-5120.38,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Consolidation between federated entities (-),2025,-8221.55,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,1998,13937.43,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,1999,13147.74,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2000,12369.28,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2001,11600.62,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2002,11307.53,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2003,10090.03,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2004,9461.67,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2005,8127.95,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2006,7859.33,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2007,7797.92,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2008,8182.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2009,14876.29,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2010,16580.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2011,17345.64,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2012,18041.94,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2013,17501.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2014,19376.6,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2015,19630.06,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2016,19977.59,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2017,19696.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2018,19885.13,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2019,20133.27,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2020,26830.43,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2021,30426.23,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2022,34123.34,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2023,37688.15,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2024,47477.66,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CGD: Consolidated gross debt,FLC: Flemish Community,2025,59051.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2009,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2010,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2011,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2013,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2014,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2015,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2016,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2017,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2018,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2019,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2020,15.82,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2021,15.93,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2022,26.61,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2023,38.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2024,43.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,GEC: German Community,2025,53.44,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,1998,1892.96,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,1999,1864.56,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2000,1776.75,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2001,2650.44,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2002,1801.83,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2003,591.21,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2004,189.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2005,355.2,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2006,509.09,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2007,1054.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2008,178.49,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2009,257.27,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2010,230.96,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2011,234,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2012,241.08,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2013,212.75,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2014,541.87,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2015,1503.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2016,1275.04,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2017,1655.66,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2018,1632.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2019,1556.75,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2020,1595.09,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2021,1552.11,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2022,1805.52,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2023,2312.89,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2024,5703.5,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,TCAHD: Breakdown by holders,FLC: Flemish Community,2025,8549.4,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,1998,8529.95,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,1999,7972.93,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2000,8995.24,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2001,9764.91,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2002,10724.12,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2003,10552.69,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2004,10908.31,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2005,10962.65,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2006,11225.74,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2007,11797.1,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2008,13140.87,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2009,14817.39,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2010,15620.29,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2011,16807.34,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2012,17750.49,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2013,18348.62,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2014,19524.81,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2015,20368.77,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2016,21325.87,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2017,21282.35,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2018,21634.12,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2019,23138.11,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2020,27772.68,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2021,31446.68,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2022,34235.86,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2023,36161.44,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2024,38253.76,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,WLR: Walloon Region,2025,40821.97,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,1998,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,1999,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2000,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2001,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2002,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2003,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2004,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2005,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2006,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2007,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2008,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2009,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2010,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2011,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2012,0,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2013,-103.16,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2014,-46.53,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2015,-62.32,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2016,-79.18,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2017,-35.14,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2018,-53.26,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2019,-34.36,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2020,-2.47,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2021,48.46,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2022,60.48,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2023,53.44,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2024,19.61,A: Normal,F: Free (free for publication),,0: Zero
+BE2:DF_CGDS1312(1.0),A: Annual,CONTRIB: p.m. Contribution of the subsector to the total consolidated gross debt,CFL: Commission of the Flemish-speaking Community,2025,49.72,A: Normal,F: Free (free for publication),,0: Zero

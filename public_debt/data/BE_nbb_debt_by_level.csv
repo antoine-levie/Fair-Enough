@@ -1,0 +1,169 @@
+DATAFLOW,FREQ,ITEM,GSECTOR,INSTRUMENT,TIME_PERIOD,OBS_VALUE,OBS_STATUS,CONF_STATUS,UNIT_MULT,DECIMALS
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,1998,248941,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,1999,251792,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2000,254047,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2001,260150,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2002,260782,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2003,251719,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2004,252683,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2005,260293,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2006,263032,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2007,265823,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2008,291066,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2009,299773,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2010,311674,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2011,333038,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2012,343725,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2013,352262,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2014,363300,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2015,370778,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2016,384865,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2017,387991,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2018,391515,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2019,397451,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2020,430882,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2021,460089,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2022,479836,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2023,509237,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2024,525576,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1311: Federal government, consolidated",F: Total,2025,557655,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,1998,-18432,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,1999,-18287,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2000,-18851,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2001,-19447,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2002,-19560,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2003,-10551,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2004,-9975,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2005,-10439,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2006,-11112,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2007,-12353,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2008,-12245,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2009,-11737,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2010,-13014,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2011,-14792,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2012,-14570,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2013,-15679,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2014,-15407,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2015,-16780,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2016,-18181,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2017,-18159,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2018,-17732,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2019,-16496,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2020,-16967,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2021,-20835,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2022,-21500,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2023,-22799,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2024,-24834,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,ISC: Intersectoral consolidation (-),F: Total,2025,-24032,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,1998,277597,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,1999,279630,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2000,281367,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2001,286744,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2002,288489,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2003,286379,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2004,288542,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2005,295285,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2006,297590,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2007,300599,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2008,327723,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2009,347318,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2010,364352,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2011,389536,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2012,404898,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2013,414630,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2014,431871,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2015,439197,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2016,453212,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2017,455132,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2018,460277,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2019,468405,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2020,516494,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2021,550322,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2022,580379,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2023,617215,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2024,644027,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1300: General government, consolidated",F: Total,2025,692833,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,1998,30317,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,1999,29581,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2000,28969,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2001,28997,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2002,29770,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2003,27141,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2004,26723,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2005,25279,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2006,25417,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2007,26036,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2008,28248,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2009,37811,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2010,41514,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2011,44513,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2012,46943,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2013,47292,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2014,50867,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2015,52352,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2016,59678,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2017,59156,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2018,60515,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2019,63079,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2020,78044,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2021,86464,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2022,95767,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2023,103758,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2024,116086,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1312: Communities and regions, consolidated",F: Total,2025,131002,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,1998,13482,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,1999,13537,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2000,14178,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2001,15147,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2002,15511,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2003,16051,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2004,17001,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2005,17383,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2006,17739,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2007,18360,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2008,17674,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2009,17292,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2010,19001,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2011,20767,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2012,22190,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2013,23155,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2014,25289,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2015,24670,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2016,24610,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2017,24039,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2018,23964,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2019,23625,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2020,23851,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2021,23981,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2022,25717,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2023,26467,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2024,26764,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1313: Local government, consolidated",F: Total,2025,27835,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,1998,3290,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,1999,3007,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2000,3024,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2001,1898,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2002,1986,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2003,2018,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2004,2109,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2005,2769,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2006,2514,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2007,2734,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2008,2981,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2009,4179,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2010,5178,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2011,6010,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2012,6610,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2013,7600,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2014,7822,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2015,8177,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2016,2240,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2017,2105,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2018,2015,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2019,746,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2020,684,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2021,622,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2022,560,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2023,552,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2024,435,A: Normal,F: Free (free for publication),6: Millions,0: Zero
+BE2:DF_CGD(1.0),A: Annual,CGD: Consolidated gross debt,"S1314: Social security funds, consolidated",F: Total,2025,373,A: Normal,F: Free (free for publication),6: Millions,0: Zero
