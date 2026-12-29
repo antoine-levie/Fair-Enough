@@ -1,5 +1,7 @@
 # Fair Enough? Public debt charts for Belgium
 
+> **Work in progress:** the post is not published yet, and these charts may still change.
+
 The code, the data and the charts behind the public debt post of the *Fair Enough?* series: what each
 generation inherits, what the debt costs, why it grew, and what it would take to bring it down.
 
